@@ -1,30 +1,25 @@
 {
-  "title": "Refund Policy | Bulk Barcode Generato",
-  "description": "Find out how to request a refund from Bulk Barcode Generato and what to do about a future renewal.",
+  "title": "Refund Policy — Bulk Barcode Generato",
+  "description": "Refund Policy for Bulk Barcode Generato: data practices, commitments, and how to reach the operator.",
   "h1": "Refund Policy",
-  "heroText": "If Bulk Barcode Generato cannot deliver what you paid for, the charge will be refunded. This is an independent site run by its owner.",
+  "heroText": "This page states the refund policy for Bulk Barcode Generato. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "request",
-      "title": "Request a refund",
-      "body": "Use the [contact form](/contact/) to explain what went wrong and include the order reference from your receipt. Do not include full card details or attach your spreadsheet."
+      "id": "refund",
+      "title": "Refund",
+      "body": "Payments are taken by a hosted payment provider; this site never sees or stores your card details. Prices and any tax that applies are shown at checkout. A subscription is billed in advance for the period you choose and renews until you cancel. You can cancel at any time from your account: no further charge is made, and what you paid for stays available until the end of the period already paid. Refunds: within 14 days of a charge, if you have not used the paid allowance that charge covers, ask through the site's contact options for a full refund. A period or allowance already used is not refunded, except where the law requires it. If a fault of ours keeps a paid feature from working, ask for a refund in proportion. Nothing here limits the rights you have under the consumer law of where you live."
     },
     {
-      "id": "renewals",
-      "title": "Stop a future renewal",
-      "body": "A refund request does not cancel a subscription. If you want to stop future charges, contact us before your next billing date and say that you want to cancel."
-    },
-    {
-      "id": "rights",
-      "title": "Your refund rights",
-      "body": "Nothing in this policy limits any refund rights you have under applicable law."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "url": "https://site.example/refund/",
-    "name": "Refund Policy"
+    "name": "Refund Policy",
+    "dateModified": "2026-12-26"
   }
 }

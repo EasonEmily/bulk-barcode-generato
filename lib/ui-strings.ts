@@ -17,7 +17,23 @@
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
+  msgName:'Name',msgEmail:'Reply email',msgText:'Message',msgSending:'Sending…',msgSend:'Send message',msgStored:'Message saved. Thank you for getting in touch.',msgFailed:'Could not save your message. Check the fields and try again.',
+  monthChoice:'Monthly',yearChoice:'Yearly',billingLabel:'Billing period',noSale:'Checkout unavailable',requestRefund:'Contact support',
+
+  badFile: 'Choose a nonempty CSV or XLSX file with readable rows on its first sheet.',
+  badCSV: 'Check the quote marks in the CSV or save it as XLSX and try again.',
+  loadSheet: 'The spreadsheet reader could not load. Check your connection and choose the file again.',
+  loadPDF: 'The PDF writer could not load. Check your connection and retry.',
+  failedPDF: 'The PDF could not be created. Your rows are still here. Try again.',
+  missingID: 'Blank ID', badID: 'Use printable ASCII characters', longID: 'Too wide for this label', noMatch: 'No matching price', multiple: 'Duplicate price entries', badPrice: 'Check price', badCount: 'Check received quantity',
+  skip: 'Skip to content', menu: 'Menu', credit: 'Built with ShipSite', navLabel: 'Main navigation',
+  input: 'Input', paste: 'Paste IDs', file: 'CSV or XLSX file', choose: 'Choose file', paper: 'Paper', ids: 'One ID per line', placeholder: '00123\nBIN-B2', column: 'ID column', header: 'First row is a header', clear: 'Clear',
+  needIDs: 'Add IDs to download', needFile: 'Choose a file to download', download: 'Download PDF', reading: 'Reading spreadsheet…', processing: 'Drawing labels…', saving: 'Saving PDF…', saved: 'PDF ready. Print at actual size.',
+  priceFile: 'Match a price list', quantity: 'Received quantity', each: 'One each', priceID: 'Price list ID', price: 'Price column', priceHeader: 'Price list has a header', remove: 'Remove price list',
+  label: 'Label PDF', row: 'Row', labels: 'labels', flagged: 'flagged', excluded: 'excluded', exclude: 'Exclude', include: 'Restore', previous: 'Previous', next: 'Next', review: 'Review rows', invalid: 'Fix a flagged row or restore a valid ID to print.',
+  sample: 'Sample', try: 'Try sample', undo: 'Return to my batch', again: 'Make barcode labels', hint: 'Code 128 labels. Up to 1,000 rows free per batch.', limit: 'Free batches include 1,000 source rows. Split this list into smaller batches.', countLimit: 'Reduce quantities to print up to 20,000 labels in one file.', perBatch: 'Source rows',
+  faqTitle:"Printing questions",skipLink:"Skip to content",menuTitle:"Menu",creditLink:"Built with ShipSite",backTitle:"Make barcode labels",
+  sampleIDs: '00123\nBIN-B2', wrongType: 'Choose a CSV or XLSX file.', printExcel: 'Print Barcode Labels from Excel', fileHint: 'Drop your delivery sheet here', feedback: 'Send feedback',
   // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
 } satisfies Record<string, string>;
 

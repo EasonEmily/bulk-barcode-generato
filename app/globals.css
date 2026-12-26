@@ -1,5 +1,9 @@
+@import "@fontsource/barlow-semi-condensed/latin-800.css";
+@import "@fontsource/public-sans/latin-400.css";
+@import "@fontsource/public-sans/latin-700.css";
 @import "tailwindcss";
 @import "./frame-theme.css";
+@import "./labels.css";
 
 /* This site's stylesheet. It is the site's own file: its engineer writes the
    look here (the :root colour, font, radius and motion values, the base
