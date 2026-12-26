@@ -1,6 +1,5 @@
-import {Section,Points,Faq,Closing} from '@/components/Layout';
+import {Section,Points} from '@/components/Layout';
 import {SiteHeader,SiteFooter} from '@/components/site/SiteChrome';
-import {MessageForm} from './MessageForm';
 import {uiStringsFor} from '@/lib/ui-strings';
 import type {NativeRouteProps} from './registry';
 export default function TermsPage({config,content,route}:NativeRouteProps){

@@ -1,4 +1,4 @@
-.skip:not(:focus){position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.skip:not(:focus){position:absolute;left:16px;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 .skip:focus{position:fixed;top:10px;left:10px;z-index:100;background:white;padding:12px}
 .ss-header,.ss-header-row{background:var(--background)}
 .ss-header a,.ss-footer a{font-weight:700;text-decoration:none}
@@ -44,3 +44,8 @@ main .ss-faq{display:grid;gap:12px}
 main .ss-section[data-band] :is(.ss-plan,.ss-faq details){background:white}
 .sheetControls:not([hidden]){display:grid;gap:16px;min-width:0}
 .composer [hidden]{display:none}
+#main > .ss-hero ~ .ss-section:not(.ss-closing) > .ss-container{grid-column:content;inline-size:100%;max-inline-size:none}
+#tool .ss-tool-part:has(.proof){justify-content:flex-start}
+#tool .proof{margin:0;min-width:0;overflow-wrap:anywhere}
+#tool .proofRow,.sheetControls .tools>*{min-width:0;overflow-wrap:anywhere}
+#tool .sheetControls:has(.loaded){gap:10px}

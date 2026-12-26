@@ -7,77 +7,73 @@
   "sections": [
     {
       "id": "tool",
-      "title": "Make barcode labels",
-      "body": "Use a column from a CSV or XLSX file, or paste one ID per line. Get a paginated Code 128 label PDF for A4 or Letter paper."
+      "title": "Print barcode labels from Excel",
+      "body": "Use the first worksheet of an XLSX file, choose a CSV, or paste one inventory ID per line. The PDF puts 14 Code 128 labels on each full sheet. For a delivery, start with the items you actually received, not the entire catalog."
     },
     {
       "id": "workflow",
-      "title": "Check the right IDs",
-      "body": "Keep your inventory file in its usual order. The [Bulk Barcode Generator import instructions](https://bulkbarcodegenerator.work/) describe reading the first column (read December 26, 2026); here you can use the column that already holds your IDs.",
+      "title": "Match a delivery to your price list",
+      "body": "Suppose your catalog has 800 products but only three arrived today. You can print just those three products in delivery order, with as many copies as arrived. Neither file needs to be sorted first.",
       "steps": [
         {
-          "title": "Identify the value to encode",
-          "body": "Suppose your stock sheet lists Product, Bin, and SKU in that order. Use SKU if your inventory system looks up products by SKU; use Bin instead if these labels are for shelf locations."
+          "title": "Choose the receiving sheet",
+          "body": "Switch to file input and choose your delivery file. Check the ID column and whether the first row contains headings. If your columns are Product, Bin and SKU, choose C for SKU. Check a known value like 00427. If the spreadsheet already lost its zeros, restore them from the original record first."
         },
         {
-          "title": "Compare against a known record",
-          "body": "Check an ID you recognize against the original system before exporting. If it should be 00427 but the spreadsheet has already dropped the leading zeros, recover the correct value from your inventory records."
+          "title": "Set the number of copies",
+          "body": "Select the quantity received, not the quantity ordered. For two cartons of the same SKU, a quantity of 2 produces two labels. If each row already represents a single carton, use one copy per row. Repeated delivery rows stay separate."
         },
         {
-          "title": "Trace a flagged entry",
-          "body": "If a label cannot be made from an ID, use its source row to locate the original entry. A blank between valid records is easier to investigate while you still have the surrounding product names."
+          "title": "Add the price list",
+          "body": "Check the catalog ID and price columns. An exact match for 00427 with a price of $6.50 prints the price beside the ID. The bars encode only 00427. A missing match or two catalog entries for that ID will flag the delivery row rather than guess a price."
         },
         {
-          "title": "Keep deliberate repeats",
-          "body": "Two rows may refer to the same item because you need a label for each carton. Check repeated IDs against your packing list before treating them as mistakes or deleting them from your file."
-        },
-        {
-          "title": "Verify the batch scope",
-          "body": "If your workbook contains old stock as well as current stock, check which records belong in today's run. A valid ID can still be the wrong label if it comes from a discontinued item."
+          "title": "Review the exceptions",
+          "body": "The row number above a label points back to the original sheet, even after you exclude an entry. Flagged rows stay out of the PDF. Check the label total against the delivery slip, then correct the source file and choose it again if anything is missing."
         }
       ]
     },
     {
       "id": "printing",
-      "title": "Test before printing stock",
-      "body": "Match the PDF to the paper in your printer. If you use precut stock, [Avery’s template notes](https://www.avery.com/templates/5160) explain why spacing and margins matter as much as label dimensions (read December 26, 2026).",
-      "steps": [
+      "title": "Test one sheet first",
+      "body": "Choose A4 or Letter to match the paper in the tray. Download the PDF and print the first page on plain paper at actual size. The layout has two columns and seven rows. Hold your test page against the label stock to check the spacing before you print the rest.",
+      "items": [
         {
-          "title": "Print one sheet at actual size",
-          "body": "Turn off fit-to-page scaling. Start on plain paper, then hold the test print behind the label stock against a light and check the first and last positions for drift."
+          "title": "Check the scan",
+          "body": "Scan a short ID and the longest one in your batch into a blank text field. Compare each result with its stock record, including any spaces and leading zeros."
         },
         {
-          "title": "Scan with your usual reader",
-          "body": "Scan a sample into a blank field and compare the returned text with the original ID character by character. Try the longest ID too, and confirm it reads on the surface where it will be used."
+          "title": "Check the last page",
+          "body": "A delivery of 17 units fills one page and puts three labels on the next. Look for the last item on the delivery slip before sending both sheets to the printer."
         }
       ]
     },
     {
       "id": "next-batch",
-      "title": "Ready to make labels?",
-      "body": "[Generate a label PDF](/#tool)."
+      "title": "Prepare the next batch",
+      "body": "Clear the inputs when you move to another delivery. Keep the original files and downloaded PDF together if you need an exact reprint later. You can try the sample without clearing your current list, then undo the sample to return to your own work."
     }
   ],
   "faq": [
     {
-      "question": "How much can I put in a free batch?",
-      "answer": "Up to 1,000 source rows per batch. If you have a larger sheet, split it into smaller jobs or [compare batch plans](/pricing/)."
+      "question": "How much fits in a free batch?",
+      "answer": "Up to 1,000 input rows, including excluded and flagged rows. The header does not count when marked as a header. Quantities can produce up to 20,000 labels per PDF. Split larger deliveries into separate files."
     },
     {
-      "question": "Does this assign product numbers?",
-      "answer": "No. [The tool is for IDs you already use](/about/). If a retailer requires an assigned product number, obtain that number before making a label."
+      "question": "Can I get new product numbers here?",
+      "answer": "No. The barcode represents an ID you supply. Use numbers already assigned to your products or locations."
     },
     {
       "question": "What if the bars look clipped on paper?",
-      "answer": "Check whether your printer’s printable area cuts into the layout. Inspect the outer labels first, and don’t trim away the blank space to either side of the bars."
+      "answer": "Check the paper size in the PDF viewer and printer settings. Turn off scaling and check that no printing crosses the blank area at either end of the bars."
     },
     {
-      "question": "Can I make shelf labels from a list of location IDs?",
-      "answer": "Yes. Use the location ID that your stock workflow expects to receive. For example, use B03-02 if that is the value your system looks up when a worker scans the second position in bay B03."
+      "question": "Can I print shelf labels instead?",
+      "answer": "Yes. Paste location codes such as A-03-12 and B-04-08 on separate lines, or select the bin column from your stock sheet."
     },
     {
-      "question": "What if my labels contain sensitive internal IDs?",
-      "answer": "Only use records you are authorized to print. See [how tool data is handled](/privacy/) before working with a restricted stock list."
+      "question": "Do my stock records leave my device?",
+      "answer": "The browser reads your files, matches the rows and builds the PDF locally. You do not need a plug-in or permission to connect to your store. On a shared computer, remove the downloaded file when you are finished."
     }
   ],
   "schema": {

@@ -8,27 +8,27 @@
     {
       "id": "acceptable-use",
       "title": "Use IDs you control",
-      "body": "Only enter IDs you have permission to use. Do not use labels to misrepresent products, assets, or shipments."
+      "body": "Enter only product or asset IDs you have permission to use. Do not misrepresent goods, shipments or ownership with labels you print."
     },
     {
       "id": "output-checks",
-      "title": "Check labels before printing",
-      "body": "For an Excel file, check that column selection points to the intended IDs and that any leading zeros are present in the source data.",
+      "title": "Check before printing",
+      "body": "Compare the preview with the original sheet. Check the ID column, leading zeros, received quantities and any prices you matched. Flagged rows do not print.",
       "items": [
         {
-          "title": "Check your stock",
-          "body": "Do not assume a label PDF matches pre-cut stock such as Avery 5160 unless the layout names that stock. Bulk Barcode Generato is not affiliated with Avery."
+          "title": "Match the paper",
+          "body": "The PDF places 14 labels on A4 or Letter paper. It isn’t a template for pre-cut stock such as Avery 5160. Bulk Barcode Generato is independent of Avery."
         },
         {
-          "title": "Check the printed result",
-          "body": "Make a test print and scan a sample with the reader you intend to use before printing the whole batch."
+          "title": "Test one sheet",
+          "body": "Print at actual size and scan a label with your own reader before printing the rest of the batch."
         }
       ]
     },
     {
       "id": "paid-use",
       "title": "Paid purchases",
-      "body": "Review [plan details and billing periods](/pricing/) before paying. See the [refund policy](/refund/) if a paid batch is not delivered. These terms do not limit rights that applicable law gives you."
+      "body": "Only the free tool is available now. Before any future purchase, review the [prices and billing periods](/pricing/) and the [refund policy](/refund/). These terms do not limit your legal rights."
     }
   ],
   "schema": {

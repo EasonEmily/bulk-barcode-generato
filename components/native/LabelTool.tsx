@@ -12,8 +12,9 @@ export function LabelTool({t}:{t:UiStrings}){
  const [mode,setMode]=useState('paste'),[text,setText]=useState(''),[paper,setPaper]=useState('A4');
  const [file,setFile]=useState<Sheet|null>(null),[prices,setPrices]=useState<Sheet|null>(null);
  const [map,setMap]=useState(empty),[removed,setRemoved]=useState<number[]>([]),[page,setPage]=useState(0);
+ const [alternate,setAlternate]=useState({map:empty,removed:[] as number[],page:0});
  const [loading,setLoading]=useState(''),[failure,setFailure]=useState({field:'',message:''}),[progress,setProgress]=useState(-1),[saved,setSaved]=useState(false),[over,setOver]=useState(false);
- const [backup,setBackup]=useState<null|{mode:string;text:string;file:Sheet|null;prices:Sheet|null;map:Mapping;removed:number[];paper:string;page:number}>(null);
+ const [backup,setBackup]=useState<null|{mode:string;text:string;file:Sheet|null;prices:Sheet|null;map:Mapping;removed:number[];paper:string;page:number;alternate:typeof alternate}>(null);
  const paste=mode==='paste',busy=!!loading||progress>=0;
  const rows=useMemo(()=>paste?(text?text.replace(/\r?\n$/,'').split(/\r?\n/).map(id=>[id]):[]):file?.rows||[],[paste,file,text]);
  const limit=rows.length-Number(map.skip)>1000;
@@ -23,7 +24,7 @@ export function LabelTool({t}:{t:UiStrings}){
  const ready=!problem&&count>0;
  const reset=()=>{setPage(0);setSaved(false);setFailure({field:'',message:''})};
  function update(changes:Partial<Mapping>){setMap({...map,...changes});reset()}
- function resetInput(){reset();setRemoved([]);setMap(empty);setPrices(null);setText('');setFile(null)}
+ function resetInput(){reset();setAlternate({map:empty,removed:[],page:0});setRemoved([]);setMap(empty);setPrices(null);setText('');setFile(null)}
  async function load(f:File|undefined,isPrice=false){
   if(!f||busy)return;
   const field=isPrice?'prices':'file';setLoading(field);setFailure({field:'',message:''});
@@ -44,8 +45,8 @@ export function LabelTool({t}:{t:UiStrings}){
  }
  function sample(){
   if(busy)return;
-  if(backup){setText(backup.text);setFile(backup.file);setMode(backup.mode);setPrices(backup.prices);setMap(backup.map);setRemoved(backup.removed);setPaper(backup.paper);reset();setPage(backup.page);setBackup(null)}
-  else{setBackup({mode,text,file,prices,map,removed,page,paper});resetInput();setMode('paste');setText(t.sampleIDs)}
+  if(backup){setText(backup.text);setFile(backup.file);setMode(backup.mode);setPrices(backup.prices);setMap(backup.map);setRemoved(backup.removed);setPaper(backup.paper);reset();setPage(backup.page);setAlternate(backup.alternate);setBackup(null)}
+  else{setBackup({mode,text,file,prices,map,removed,page,paper,alternate});resetInput();setMode('paste');setText(t.sampleIDs)}
   document.getElementById('tool')?.scrollIntoView({block:'start'});
  }
  function select(key:'id'|'qty'|'priceID'|'price',label:string,sheet:Sheet){
@@ -54,9 +55,9 @@ export function LabelTool({t}:{t:UiStrings}){
  }
  const error=(field:string)=>failure.field===field?<p role="alert">{failure.message}</p>:loading===field?<p role="status">{t.reading}</p>:null;
  const stage=backup?'idle':progress>=0?'working':failure.field==='pdf'?'error':saved?'success':'idle';
- return <><div data-capability="labels" data-operation="labels" data-state={stage} data-error={stage==="error"?"pdf":undefined}><ToolFrame id="tool" label={t.input} error="pdf" state={stage}>
+ return <><div data-capability="labels" data-operation="labels" data-state={stage} data-error={stage==="error"?"pdf":undefined}><ToolFrame id="tool" label={t.input} error="pdf" state={stage} input={
  <fieldset disabled={busy} className="composer">
- <Fields columns={2}><Field label={t.input} htmlFor="mode"><select id="mode" data-tool-input="mode" value={mode} onChange={e=>{setMode(e.target.value);reset();setMap(empty);setPrices(null);setRemoved([])}}><option value="paste">{t.paste}</option><option value="file">{t.file}</option></select></Field>
+ <Fields columns={2}><Field label={t.input} htmlFor="mode"><select id="mode" data-tool-input="mode" value={mode} onChange={e=>{setAlternate({map,removed,page});setMode(e.target.value);reset();setMap(alternate.map);setRemoved(alternate.removed);setPage(alternate.page)}}><option value="paste">{t.paste}</option><option value="file">{t.file}</option></select></Field>
  <Field label={t.paper} htmlFor="paper"><select id="paper" data-tool-input="paper" value={paper} onChange={e=>{setPaper(e.target.value);setSaved(false)}}><option>A4</option><option>Letter</option></select></Field></Fields>
  <div hidden={!paste}><Field label={t.ids} htmlFor="ids"><textarea id="ids" data-tool-input="ids" spellCheck={false} placeholder={t.placeholder} value={text} rows={rows.length?3:7} onChange={e=>{setText(e.target.value);setRemoved([]);reset()}}/></Field></div>
  <div className="sheetControls" hidden={paste}>
@@ -73,12 +74,12 @@ export function LabelTool({t}:{t:UiStrings}){
  {progress>=0&&<progress value={progress} max={100} aria-label={t.processing}/>}{error('pdf')}
  {saved&&<p role="status">{t.saved} {!backup&&<a href="/contact/">{t.feedback}</a>}</p>}
  {!rows.length&&<p className="smallprint">{t.hint}</p>}
- </fieldset>
- {labels.length>0&&<div className="proof" data-tool-output="labels" data-state="result">
+ </fieldset>}
+ result={labels.length>0&&<div className="proof" data-tool-output="labels" data-state="result">
  <div className="tools"><strong>{backup&&`${t.sample}: `}{count} {t.labels}</strong><span>{labels.filter(l=>l.issue).length} {t.flagged}, {removed.length} {t.excluded}</span></div>
  <div className="proofRows">{labels.slice(page*4,page*4+4).map(l=>{const out=removed.includes(l.row);return <div key={l.row} className="proofRow"><div className="tools"><span>{t.row} {l.row}{!l.issue&&` × ${l.qty}`}</span><button disabled={busy} className="quiet" onClick={()=>{setSaved(false);setRemoved(out?removed.filter(n=>n!==l.row):[...removed,l.row])}}>{out?t.include:t.exclude}</button></div>{out?<p>{l.id} ({t.excluded})</p>:l.issue?<p className="flag">{l.id} {l.issue}</p>:<Barcode pattern={l.bits} id={l.id} price={l.price}/>}</div>})}</div>
  {labels.length>4&&<div className="tools"><button className="quiet" disabled={!page} onClick={()=>setPage(page-1)}>{t.previous}</button><span>{page+1} / {Math.ceil(labels.length/4)}</span><button className="quiet" disabled={(page+1)*4>=labels.length} onClick={()=>setPage(page+1)}>{t.next}</button></div>}
- </div>}
- </ToolFrame></div>
+ </div>} />
+ </div>
  <div className="specimen" data-shipsite-sample="labels"><div><strong>{t.sample}</strong><pre>{t.sampleIDs}</pre></div>{t.sampleIDs.split('\n').map(id=><Barcode key={id} pattern={bits(id)} id={id}/>)}<button className="quiet" disabled={busy} onClick={sample}>{backup?t.undo:t.try}</button></div></>
 }

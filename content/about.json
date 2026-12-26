@@ -7,13 +7,13 @@
   "sections": [
     {
       "id": "method",
-      "title": "From stock list to paper",
-      "body": "The [label tool](/) reads item IDs in your browser and lays them out in a printable file. It does not track stock levels or assign product numbers."
+      "title": "Labels for what arrived",
+      "body": "If a carton holds six blue mugs, the [label tool](/) can match the mug ID on your delivery sheet to your price list and print six copies. It uses the numbers you supply. It doesn’t issue product codes or update your inventory."
     },
     {
       "id": "ownership",
       "title": "Who runs the site",
-      "body": "This is an independent site run by its owner. It is not affiliated with the brands it names. Read the [privacy policy](/privacy/) for how work files and account details are handled."
+      "body": "Bulk Barcode Generato is independent and run by its owner, with no affiliation to the brands mentioned here. Read the [privacy policy](/privacy/) to see what stays in your browser."
     }
   ],
   "schema": {

@@ -7,23 +7,23 @@
   "sections": [
     {
       "id": "what-to-include",
-      "title": "What to include",
-      "body": "For a wrong result, share a made-up ID that reproduces the issue, what happened and what you expected.",
+      "title": "Help us reproduce the problem",
+      "body": "Tell us what you entered in the [label tool](/) and what came out. A made-up example like “00123 printed as 123” helps us check the same steps.",
       "items": [
         {
-          "title": "Feature request",
-          "body": "Tell us which part of your label job you cannot finish."
+          "title": "Feature requests",
+          "body": "Describe the job you couldn’t finish, such as fitting labels to a particular sheet size."
         },
         {
           "title": "Billing or privacy",
-          "body": "For billing, include the order reference. For a privacy or deletion request, describe what you want us to do."
+          "body": "For a charge, include the order reference. For a privacy request, tell us which details you want to review, correct or delete."
         }
       ]
     },
     {
       "id": "what-to-leave-out",
-      "title": "What to leave out",
-      "body": "Do not send stock files, passwords or card details. We cannot issue product numbers or service your printer."
+      "title": "Keep private details out",
+      "body": "Leave out real stock files, passwords and card details. We can help with the PDF, but we can’t issue product numbers or service printers."
     }
   ]
 }

@@ -1,86 +1,51 @@
 {
   "title": "Bulk Barcode Generato | Pricing",
-  "description": "Choose a free standard batch, a plan for recurring label jobs, or a one-time purchase for a large spreadsheet.",
+  "description": "Print free barcode labels from up to 1,000 spreadsheet rows per batch. Compare the free tool with planned options for larger deliveries.",
   "h1": "Pricing",
-  "heroText": "Make a standard batch for free, choose a subscription for recurring stock jobs, or pay once for a large spreadsheet.",
+  "heroText": "Make a standard batch for free. Larger batches and saved spreadsheet settings are coming soon.",
   "ctas": [
     {
       "label": "Make free labels",
       "href": "/",
       "primary": false
-    },
-    {
-      "label": "Choose Pro monthly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "repeat"
-    },
-    {
-      "label": "Choose Pro yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "repeat-year"
-    },
-    {
-      "label": "Choose Volume monthly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "volume"
-    },
-    {
-      "label": "Choose Volume yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "volume-year"
-    },
-    {
-      "label": "Buy One Batch",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "one-batch"
     }
   ],
   "sections": [
     {
       "id": "plans",
-      "title": "Choose a plan",
-      "body": "Hosted checkout shows any applicable tax.",
+      "title": "Free and planned options",
+      "body": "Only Free is available now. Compare planned prices for larger jobs below.",
       "items": [
         {
           "title": "Free",
-          "body": "$0. For occasional stock labels. Download the standard A4 or Letter PDF without an account or watermark."
+          "body": "$0. Turn a delivery sheet into an A4 or Letter PDF without an account or watermark."
         },
         {
           "title": "Pro",
-          "body": "$4.99 a month. Recommended for recurring jobs that use the same spreadsheet layout."
+          "body": "$4.99 a month. Reuse column choices for regular deliveries."
         },
         {
           "title": "Pro",
-          "body": "$3.25 a month equivalent. $39 today, billed yearly. Save 34.9% compared with monthly billing. For recurring jobs you expect to run throughout the year."
+          "body": "$3.25 a month equivalent. Billed yearly at $39. Save 34.9% over monthly billing. Reuse column choices for regular deliveries."
         },
         {
           "title": "Volume",
-          "body": "$9.99 a month. For warehouses printing larger inventory lists regularly."
+          "body": "$9.99 a month. Handle large inventories across multiple spreadsheet layouts."
         },
         {
           "title": "Volume",
-          "body": "$8.25 a month equivalent. $99 today, billed yearly. Save 17.4% compared with monthly billing. For high-volume printing throughout the year."
+          "body": "$8.25 a month equivalent. Billed yearly at $99. Save 17.4% over monthly billing. Handle large inventories across multiple spreadsheet layouts."
         },
         {
           "title": "One Batch",
-          "body": "$4.99 once. For a large stocktake or relabeling job that does not need a subscription."
+          "body": "$4.99 once. Cover a single stocktake without a subscription."
         }
       ]
     },
     {
       "id": "comparison",
-      "title": "Compare batch allowances",
-      "body": "Subscription allowances are the same on monthly and yearly billing.",
+      "title": "Batch allowances",
+      "body": "Monthly and annual subscriptions would have the same monthly allowance.",
       "table": {
         "caption": "Batch capacity and reusable settings",
         "columns": [
@@ -141,26 +106,26 @@
     },
     {
       "id": "faq",
-      "title": "Billing questions",
-      "body": "Keep your order reference from checkout in case you need help with a charge."
+      "title": "Limits and billing",
+      "body": "You can run another free batch as soon as you finish the first one."
     }
   ],
   "faq": [
     {
       "question": "What counts toward the row limit?",
-      "answer": "Every candidate row counts, including flagged or excluded rows. The header does not count."
+      "answer": "Count all candidate rows, even those you exclude or the tool flags. A header marked for skipping doesn’t count."
     },
     {
-      "question": "When does a paid batch count?",
-      "answer": "It counts when you claim the completed batch. Previews, failed jobs and repeat downloads of the same result do not count again."
+      "question": "Would a second download use another paid batch?",
+      "answer": "No. Under the planned terms, one claim for a completed batch would count once. Previews, failed runs and repeat downloads of that result wouldn’t use an allowance."
     },
     {
-      "question": "How do renewals and cancellation work?",
-      "answer": "Subscriptions renew at the billing interval you choose. Cancel before the next renewal to avoid another charge. Your remaining batches stay available until the end of the paid period. [Contact billing support](/contact/) if you need help."
+      "question": "How would renewals work?",
+      "answer": "Subscriptions would renew monthly or annually until cancelled. Cancelling before the next renewal would stop the next charge and leave your remaining batches available through the paid period."
     },
     {
-      "question": "How do I request a refund?",
-      "answer": "See the [refund policy](/refund/) for eligibility and what to send with your request."
+      "question": "How would I request a refund?",
+      "answer": "Send your order reference through the [contact form](/contact/). The [refund policy](/refund/) explains eligibility and deadlines."
     }
   ],
   "schema": {

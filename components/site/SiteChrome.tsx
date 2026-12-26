@@ -1,12 +1,14 @@
+'use client';
 import {Brand,Header,Footer} from '@/components/Layout';
-import {AccountArea} from '@/components/AccountArea';
+import {usePathname} from 'next/navigation';
 import type {SiteConfig} from '@/lib/site-config';
 import {uiStringsFor} from '@/lib/ui-strings';
 type Props={config:SiteConfig;currentPath?:string};
 function Mark({config}:Props){return <Brand name={config.brandName} logo={config.brandLogo} href="/"/>}
-export function SiteHeader({config,currentPath}:Props){
+export function SiteHeader({config}:Props){
+ const currentPath=usePathname();
  const t=uiStringsFor(config.language);
- return <><a className="skip" href="#main">{t.skipLink}</a><Header brand={<Mark config={config}/>} menuLabel={t.menuTitle} links={config.nav.map(link=><a key={link.href} href={link.href} aria-current={link.href===currentPath?'page':undefined}>{link.label}</a>)} actions={<AccountArea/>}/></>
+ return <><a className="skip" href="#main">{t.skipLink}</a><Header brand={<Mark config={config}/>} menuLabel={t.menuTitle} links={config.nav.map(link=><a key={link.href} href={link.href} aria-current={link.href===currentPath?'page':undefined}>{link.label}</a>)}/></>
 }
 export function SiteFooter({config}:Props){
  const t=uiStringsFor(config.language);

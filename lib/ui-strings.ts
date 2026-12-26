@@ -18,7 +18,7 @@
 /** Every string the site's code uses, in the primary language. */
 const primary = {
   msgName:'Name',msgEmail:'Reply email',msgText:'Message',msgSending:'Sending…',msgSend:'Send message',msgStored:'Message saved. Thank you for getting in touch.',msgFailed:'Could not save your message. Check the fields and try again.',
-  monthChoice:'Monthly',yearChoice:'Yearly',billingLabel:'Billing period',noSale:'Checkout unavailable',requestRefund:'Contact support',
+  monthChoice:'Monthly',yearChoice:'Yearly',billingLabel:'Billing period',noSale:'Coming soon',requestRefund:'Contact support',
 
   badFile: 'Choose a nonempty CSV or XLSX file with readable rows on its first sheet.',
   badCSV: 'Check the quote marks in the CSV or save it as XLSX and try again.',
