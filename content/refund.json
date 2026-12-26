@@ -1,35 +1,29 @@
 {
-  "title": "Refund Policy — Bulk Barcode Generato",
-  "description": "Refund Policy for Bulk Barcode Generato: data practices, commitments, and how to reach the operator.",
-  "h1": "Refund Policy",
-  "heroText": "This page states the refund policy for Bulk Barcode Generato. Practices change only after this page is updated.",
+  "title": "Print Barcode Labels From Excel | Refunds and Cancellation",
+  "description": "Find out how to request cancellation or ask for a billing review, and what details to include when you report a charge.",
+  "h1": "Refunds and Cancellation",
+  "heroText": "Cancellation stops future renewals. A refund request asks us to review a charge you have already paid.",
   "ctas": [],
   "sections": [
     {
-      "id": "refund",
-      "title": "When to request a refund",
-      "body": "Printing is free today. If you buy a plan when sales open, you may request a full refund within 14 days of a charge if you haven’t used any of the allowance it covers. A used period or allowance is not refundable unless the law requires it. If a fault on our side prevents a paid feature from working, request a proportional refund. Your local consumer rights still apply.",
-      "items": [
-        {
-          "title": "What to send",
-          "body": "Include the order reference and explain what happened. Leave out card details. The hosted payment provider handles your card and shows prices and tax at checkout."
-        },
-        {
-          "title": "Stopping renewals",
-          "body": "Subscriptions are billed in advance and renew for the selected period until cancelled. Cancel from your account at any time to stop future charges. Access continues through the period you already paid for."
-        }
-      ]
+      "id": "cancellation",
+      "title": "Stop the next renewal",
+      "body": "Request cancellation before your next renewal. If you cannot find how to cancel, use the [contact form](/contact/) and include the billing email and plan name so we can identify the subscription."
     },
     {
-      "id": "non-affiliation",
-      "title": "Independence",
-      "body": "The site operates independently of the brands mentioned here. None sponsors or endorses the service. Trademarks belong to their respective owners."
+      "id": "refunds",
+      "title": "Request a refund review",
+      "body": "Send the charge date, amount and receipt reference if you have one. If the issue is a label count, mention the approved received quantity and the number of labels in the PDF; do not send payment card details or full spreadsheets."
+    },
+    {
+      "id": "billing-terms",
+      "title": "Check your billing terms",
+      "body": "See [Pricing](/pricing/) for plan options and [Terms](/terms/) for the conditions that apply to your purchase. Your statutory rights still apply."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Refund Policy",
-    "dateModified": "2026-12-26"
+    "url": "https://site.example/refund/"
   }
 }

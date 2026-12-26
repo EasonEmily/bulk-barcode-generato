@@ -1,11 +1,11 @@
 {
-  "name": "Bulk Barcode Generato",
-  "short_name": "Bulk Barcode Generato",
-  "description": "Choose an ID column in your spreadsheet, review flagged rows, and make printable barcode labels in your browser.",
+  "name": "Print Barcode Labels From Excel",
+  "short_name": "Print Barcode Labels Fro",
+  "description": "Match your price list to your receiving sheet and print labels for checked units received.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#ffda49",
-  "theme_color": "#ffda49",
+  "background_color": "#f4f7f5",
+  "theme_color": "#f4f7f5",
   "icons": [
     {
       "src": "/favicon.svg",

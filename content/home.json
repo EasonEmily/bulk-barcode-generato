@@ -1,150 +1,112 @@
 {
-  "title": "Bulk Barcode Generato | Free Barcode Labels from Spreadsheets",
-  "description": "Bulk Barcode Generato makes free Code 128 label PDFs from a CSV or XLSX column or pasted IDs. Find invalid entries by source row before printing.",
-  "h1": "Bulk Barcode Generato",
-  "heroText": "Bulk Barcode Generato turns your existing inventory IDs into barcode labels. The standard batch is free and needs no account.",
-  "ctas": [],
+  "title": "Print Barcode Labels From Excel Free | Receiving Labels",
+  "description": "Print Barcode Labels From Excel free. Match your price list and receiving sheet, review exceptions, and make a PDF for approved units received.",
+  "h1": "Print Barcode Labels From Excel",
+  "heroText": "Print Barcode Labels From Excel uses your two original files, so you don't have to build a separate print list. Finish this batch free in your browser, without an account, plug-in, or store connection. See [how your files are handled](/privacy/).",
+  "ctas": [
+    {
+      "label": "See which columns to use",
+      "href": "/#columns",
+      "primary": false
+    }
+  ],
   "sections": [
     {
       "id": "tool",
-      "title": "Print barcode labels from Excel",
-      "body": "Use the first worksheet of an XLSX file, choose a CSV, or paste one inventory ID per line. The PDF puts 14 Code 128 labels on each full sheet. For a delivery, start with the items you actually received, not the entire catalog."
+      "title": "Receiving Label Tool",
+      "body": "Start with the product price list and the sheet for this delivery."
     },
     {
-      "id": "workflow",
-      "title": "Match a delivery to your price list",
-      "body": "Suppose your catalog has 800 products but only three arrived today. You can print just those three products in delivery order, with as many copies as arrived. Neither file needs to be sorted first.",
+      "id": "columns",
+      "title": "Match the right columns",
+      "body": "Each file can be XLSX or CSV. Column mapping tells the tool which fields to compare and which values belong on the label.",
       "steps": [
         {
-          "title": "Choose the receiving sheet",
-          "body": "Switch to file input and choose your delivery file. Check the ID column and whether the first row contains headings. If your columns are Product, Bin and SKU, choose C for SKU. Check a known value like 00427. If the spreadsheet already lost its zeros, restore them from the original record first."
+          "title": "Find the headers",
+          "body": "For a workbook with multiple tabs, use the tab that holds the actual rows. If the export starts with a report title or date, use the row that names the columns as the header."
         },
         {
-          "title": "Set the number of copies",
-          "body": "Select the quantity received, not the quantity ordered. For two cartons of the same SKU, a quantity of 2 produces two labels. If each row already represents a single carton, use one copy per row. Repeated delivery rows stay separate."
+          "title": "Confirm the identifier",
+          "body": "Match on SKU (your product code) or barcode. Check that a code such as 0042 still has its leading zeros in both files. If the export dropped them, correct the source rather than guessing."
         },
         {
-          "title": "Add the price list",
-          "body": "Check the catalog ID and price columns. An exact match for 00427 with a price of $6.50 prints the price beside the ID. The bars encode only 00427. A missing match or two catalog entries for that ID will flag the delivery row rather than guess a price."
+          "title": "Separate price and count",
+          "body": "Take the selling price from the price list and the received quantity from the delivery record. [Microsoft's Power Query guide](https://support.microsoft.com/en-us/office/merge-queries-power-query-fd157620-5470-4c0f-b132-7ca2616d17f9) describes column-based joins for stores that already prepare their print lists in Excel (read December 26, 2026)."
+        }
+      ]
+    },
+    {
+      "id": "exceptions",
+      "title": "Review rows before printing",
+      "body": "Unmatched rows, ambiguous matches, and other unresolved exceptions stay out of the PDF. Use the source row to find what needs correcting.",
+      "items": [
+        {
+          "title": "Conflicting codes",
+          "body": "If one code points to several products, check the source records before choosing a match. Similar product names are not enough to confirm that two rows refer to the same item."
         },
         {
-          "title": "Review the exceptions",
-          "body": "The row number above a label points back to the original sheet, even after you exclude an entry. Flagged rows stay out of the PDF. Check the label total against the delivery slip, then correct the source file and choose it again if anything is missing."
+          "title": "Price or count concerns",
+          "body": "A price mismatch can be flagged when you provide a comparison price. Check which price applies before proceeding. A blank, fractional, or nonpositive unit count needs review rather than being replaced with the order quantity."
+        },
+        {
+          "title": "Repeat delivery records",
+          "body": "A duplicate batch warning is a prompt to check whether you are reprinting or receiving more stock. If no comparable batch history is available on this device, check your receiving records before printing."
         }
       ]
     },
     {
       "id": "printing",
-      "title": "Test one sheet first",
-      "body": "Choose A4 or Letter to match the paper in the tray. Download the PDF and print the first page on plain paper at actual size. The layout has two columns and seven rows. Hold your test page against the label stock to check the spacing before you print the rest.",
-      "items": [
+      "title": "Proof the label sheet",
+      "body": "The print preview and printable PDF use one label per approved unit. If you ordered five and accepted two in this delivery, the output is two labels, even if both fit on one page.",
+      "steps": [
         {
-          "title": "Check the scan",
-          "body": "Scan a short ID and the longest one in your batch into a blank text field. Compare each result with its stock record, including any spaces and leading zeros."
+          "title": "Test on plain paper",
+          "body": "Print at actual size, then hold the test against your label paper to check alignment. Scan the first and last sample labels before using the full run."
         },
         {
-          "title": "Check the last page",
-          "body": "A delivery of 17 units fills one page and puts three labels on the next. Look for the last item on the delivery slip before sending both sheets to the printer."
+          "title": "Printing an existing list?",
+          "body": "[Avery's barcode merge guide](https://www.avery.com/help/article/qr-and-barcode-merge) shows how to use an already prepared spreadsheet for printing (read December 26, 2026)."
         }
       ]
     },
     {
-      "id": "next-batch",
-      "title": "Prepare the next batch",
-      "body": "Clear the inputs when you move to another delivery. Keep the original files and downloaded PDF together if you need an exact reprint later. You can try the sample without clearing your current list, then undo the sample to return to your own work."
+      "id": "start",
+      "title": "Check your next delivery",
+      "body": "Start with the files for the stock on your receiving counter."
     }
   ],
   "faq": [
     {
-      "question": "How much fits in a free batch?",
-      "answer": "Up to 1,000 input rows, including excluded and flagged rows. The header does not count when marked as a header. Quantities can produce up to 20,000 labels per PDF. Split larger deliveries into separate files."
+      "question": "Can I use a purchase order as the receiving sheet?",
+      "answer": "Use it only if it shows what physically arrived. An unedited purchase order tells you what you expected, not what came off the truck."
     },
     {
-      "question": "Can I get new product numbers here?",
-      "answer": "No. The barcode represents an ID you supply. Use numbers already assigned to your products or locations."
+      "question": "What if the same product comes in two different sizes?",
+      "answer": "Keep a distinct identifier for each size you label. If two sizes share a code, correct the source records before relying on that code to match them."
     },
     {
-      "question": "What if the bars look clipped on paper?",
-      "answer": "Check the paper size in the PDF viewer and printer settings. Turn off scaling and check that no printing crosses the blank area at either end of the bars."
+      "question": "Can I open the PDF on another computer to print?",
+      "answer": "Yes. Save the PDF and open it on the computer connected to your printer. Check the print settings there before using label stock."
     },
     {
-      "question": "Can I print shelf labels instead?",
-      "answer": "Yes. Paste location codes such as A-03-12 and B-04-08 on separate lines, or select the bin column from your stock sheet."
-    },
-    {
-      "question": "Do my stock records leave my device?",
-      "answer": "The browser reads your files, matches the rows and builds the PDF locally. You do not need a plug-in or permission to connect to your store. On a shared computer, remove the downloaded file when you are finished."
+      "question": "Is it worth paying if I only label stock occasionally?",
+      "answer": "No. Consider the [paid plans](/pricing/) if you need to reuse several supplier setups or share batch details across shifts."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": null,
-    "name": "Bulk Barcode Generato",
-    "url": "https://site.example/",
-    "applicationCategory": "UtilityApplication",
-    "operatingSystem": "Web",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    },
     "@graph": [
       {
         "@type": "SoftwareApplication",
-        "name": "Bulk Barcode Generato",
+        "name": "Print Barcode Labels From Excel",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web browser",
         "url": "https://site.example/",
-        "applicationCategory": "UtilityApplication",
-        "operatingSystem": "Web",
         "offers": {
           "@type": "Offer",
-          "price": "0",
+          "price": 0,
           "priceCurrency": "USD"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How much can I put in a free batch?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Up to 1,000 source rows per batch. If you have a larger sheet, split it into smaller jobs or <a href=\"https://site.example/pricing/\">compare batch plans</a>."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does this assign product numbers?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. <a href=\"https://site.example/about/\">The tool is for IDs you already use</a>. If a retailer requires an assigned product number, obtain that number before making a label."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What if the bars look clipped on paper?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Check whether your printer’s printable area cuts into the layout. Inspect the outer labels first, and don’t trim away the blank space to either side of the bars."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I make shelf labels from a list of location IDs?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Use the location ID that your stock workflow expects to receive. For example, use B03-02 if that is the value your system looks up when a worker scans the second position in bay B03."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What if my labels contain sensitive internal IDs?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Only use records you are authorized to print. See <a href=\"https://site.example/privacy/\">how tool data is handled</a> before working with a restricted stock list."
-            }
-          }
-        ]
       }
     ]
   }

@@ -1,40 +1,34 @@
 {
-  "title": "Terms of Use | Bulk Barcode Generato",
-  "description": "Read the Bulk Barcode Generato terms for using your own IDs, checking label output, and making paid purchases.",
-  "h1": "Terms of Use",
-  "heroText": "These terms apply when you use Bulk Barcode Generato to create labels or buy a plan. This is an independent site run by its owner.",
+  "title": "Print Barcode Labels From Excel | Terms",
+  "description": "Read the conditions for using the receiving label tool and its paid services.",
+  "h1": "Terms of use",
+  "heroText": "These terms apply to the receiving label tool and paid services. Your statutory rights still apply.",
   "ctas": [],
   "sections": [
     {
       "id": "acceptable-use",
-      "title": "Use IDs you control",
-      "body": "Enter only product or asset IDs you have permission to use. Do not misrepresent goods, shipments or ownership with labels you print."
+      "title": "Using the tool",
+      "body": "Use files and identifiers that you have permission to process. Do not use the service to create unlawful or misleading labels or access another shop's records without permission."
     },
     {
-      "id": "output-checks",
-      "title": "Check before printing",
-      "body": "Compare the preview with the original sheet. Check the ID column, leading zeros, received quantities and any prices you matched. Flagged rows do not print.",
-      "items": [
-        {
-          "title": "Match the paper",
-          "body": "The PDF places 14 labels on A4 or Letter paper. It isn’t a template for pre-cut stock such as Avery 5160. Bulk Barcode Generato is independent of Avery."
-        },
-        {
-          "title": "Test one sheet",
-          "body": "Print at actual size and scan a label with your own reader before printing the rest of the batch."
-        }
-      ]
+      "id": "warranty",
+      "title": "Checking your labels",
+      "body": "Check the product, price, count, and printed barcode before you apply labels. The service is provided as available and does not guarantee that a label will scan or print correctly on your equipment."
     },
     {
-      "id": "paid-use",
-      "title": "Paid purchases",
-      "body": "Only the free tool is available now. Before any future purchase, review the [prices and billing periods](/pricing/) and the [refund policy](/refund/). These terms do not limit your legal rights."
+      "id": "liability",
+      "title": "Limits of liability",
+      "body": "To the extent permitted by law, the site is not responsible for indirect losses such as lost sales arising from use of the tool. Nothing here excludes liability that cannot lawfully be excluded."
+    },
+    {
+      "id": "termination",
+      "title": "Ending access",
+      "body": "You can stop using the tool at any time. Access may be suspended for abuse or unlawful use. For paid services, see [Refunds and Cancellation](/refund/)."
+    },
+    {
+      "id": "independence",
+      "title": "Independent service",
+      "body": "This is an independent site run by its owner. It is not affiliated with or endorsed by any brand it names."
     }
-  ],
-  "schema": {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "url": "https://site.example/terms/",
-    "name": "Terms of Use"
-  }
+  ]
 }

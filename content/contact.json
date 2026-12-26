@@ -1,29 +1,24 @@
 {
-  "title": "Bulk Barcode Generato | Contact",
-  "description": "Send a message about label output, a missing feature, billing or privacy.",
+  "title": "Print Barcode Labels From Excel | Contact",
+  "description": "Send a message about a label result, a receiving workflow, billing, or a privacy request.",
   "h1": "Contact",
-  "heroText": "Use the form to send the owner a message about Bulk Barcode Generato.",
+  "heroText": "Use the form to send your question to the site owner. Keep full spreadsheets and payment details out of your message.",
   "ctas": [],
   "sections": [
     {
-      "id": "what-to-include",
-      "title": "Help us reproduce the problem",
-      "body": "Tell us what you entered in the [label tool](/) and what came out. A made-up example like “00123 printed as 123” helps us check the same steps.",
-      "items": [
-        {
-          "title": "Feature requests",
-          "body": "Describe the job you couldn’t finish, such as fitting labels to a particular sheet size."
-        },
-        {
-          "title": "Billing or privacy",
-          "body": "For a charge, include the order reference. For a privacy request, tell us which details you want to review, correct or delete."
-        }
-      ]
+      "id": "receiving",
+      "title": "Label and receiving questions",
+      "body": "For a wrong result, describe the expected label or count and what you got. Include a redacted example row and your browser. For a feature request, tell us what you still do by hand."
     },
     {
-      "id": "what-to-leave-out",
-      "title": "Keep private details out",
-      "body": "Leave out real stock files, passwords and card details. We can help with the PDF, but we can’t issue product numbers or service printers."
+      "id": "account",
+      "title": "Billing and privacy requests",
+      "body": "For billing, include your order reference. For an access, correction, or deletion request, include the email used for sign-in."
+    },
+    {
+      "id": "scope",
+      "title": "Printer and store issues",
+      "body": "For printer repairs or changes to your stock records, contact your printer supplier or inventory provider."
     }
   ]
 }

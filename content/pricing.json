@@ -1,148 +1,242 @@
 {
-  "title": "Bulk Barcode Generato | Pricing",
-  "description": "Print free barcode labels from up to 1,000 spreadsheet rows per batch. Compare the free tool with planned options for larger deliveries.",
-  "h1": "Pricing",
-  "heroText": "Make a standard batch for free. Larger batches and saved spreadsheet settings are coming soon.",
+  "title": "Print Barcode Labels From Excel | Pricing",
+  "description": "Print your current batch free. Compare plans for reusing supplier setups and handing work over to another shift.",
+  "h1": "Pricing for receiving labels",
+  "heroText": "Print this delivery free, reuse supplier setups as a solo operator, or hand batches over between shifts.",
   "ctas": [
     {
-      "label": "Make free labels",
+      "label": "Print a free batch",
       "href": "/",
       "primary": false
+    },
+    {
+      "label": "Choose monthly Store Reuse",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "reuse"
+    },
+    {
+      "label": "Choose yearly Store Reuse",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "reuse-year"
+    },
+    {
+      "label": "Choose monthly Team Handoff",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "team"
+    },
+    {
+      "label": "Choose yearly Team Handoff",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "team-year"
     }
   ],
   "sections": [
     {
       "id": "plans",
-      "title": "Free and planned options",
-      "body": "Only Free is available now. Compare planned prices for larger jobs below.",
+      "title": "Choose a plan",
+      "body": "Prices are in US dollars.",
       "items": [
         {
           "title": "Free",
-          "body": "$0. Turn a delivery sheet into an A4 or Letter PDF without an account or watermark."
+          "body": "$0. Match two sheets, review exceptions, and download the complete label PDF without signing in. Keep your current settings on this device."
         },
         {
-          "title": "Pro",
-          "body": "$4.99 a month. Reuse column choices for regular deliveries."
+          "title": "Store Reuse",
+          "body": "Reuse supplier setups instead of remapping each delivery. Includes 20 saved presets, 40 preset-assisted batches per month, and 1 seat. Regular price: $9.99 a month."
         },
         {
-          "title": "Pro",
-          "body": "$3.25 a month equivalent. Billed yearly at $39. Save 34.9% over monthly billing. Reuse column choices for regular deliveries."
+          "title": "Store Reuse",
+          "body": "Reuse supplier setups instead of remapping each delivery. Includes 20 saved presets, 40 preset-assisted batches per month, and 1 seat. Pay $99.90 today and at each annual renewal."
         },
         {
-          "title": "Volume",
-          "body": "$9.99 a month. Handle large inventories across multiple spreadsheet layouts."
+          "title": "Team Handoff",
+          "body": "Give the next shift a record to work from. Share 60 saved presets across 4 seats, with 120 preset-assisted batches and 120 handoff reports per month. Pay $19.99 a month."
         },
         {
-          "title": "Volume",
-          "body": "$8.25 a month equivalent. Billed yearly at $99. Save 17.4% over monthly billing. Handle large inventories across multiple spreadsheet layouts."
-        },
-        {
-          "title": "One Batch",
-          "body": "$4.99 once. Cover a single stocktake without a subscription."
+          "title": "Team Handoff",
+          "body": "Give the next shift a record to work from. Share 60 saved presets across 4 seats, with 120 preset-assisted batches and 120 handoff reports per month. Pay $199.90 today and at each annual renewal."
         }
       ]
     },
     {
       "id": "comparison",
-      "title": "Batch allowances",
-      "body": "Monthly and annual subscriptions would have the same monthly allowance.",
+      "title": "Compare plans",
+      "body": "Choose based on who needs to pick up the next delivery.",
       "table": {
-        "caption": "Batch capacity and reusable settings",
         "columns": [
-          "Feature",
+          "Workflow",
           "Free",
-          "Pro",
-          "Volume",
-          "One Batch"
+          "Store Reuse",
+          "Team Handoff"
         ],
         "rows": [
           {
             "cells": [
-              "Batches",
-              "No monthly cap",
-              "20 per month",
-              "100 per month",
-              "1 total"
+              "Saved presets",
+              "Current setup on this device",
+              "20 saved presets",
+              "60 shared presets"
             ]
           },
           {
             "cells": [
-              "Max rows per batch",
-              "1,000",
-              "5000",
-              "20000",
-              "20000"
+              "Preset-assisted batches per month",
+              "Not included",
+              "40",
+              "120"
             ]
           },
           {
             "cells": [
-              "Saved mappings",
-              "None",
-              "5",
-              "25",
-              "None"
+              "Seats",
+              "No account required",
+              "1",
+              "4"
             ]
           },
           {
             "cells": [
-              "Extra label sizes",
-              "None",
-              "2",
-              "2",
-              "None"
-            ]
-          },
-          {
-            "cells": [
-              "Reconciliation files with the one-time purchase",
-              "Not applicable",
-              "Not applicable",
-              "Not applicable",
-              "1 per batch"
+              "Handoff reports per month",
+              "Not included",
+              "Not included",
+              "120"
             ]
           }
         ]
       }
     },
     {
-      "id": "faq",
-      "title": "Limits and billing",
-      "body": "You can run another free batch as soon as you finish the first one."
+      "id": "payment",
+      "title": "Payment",
+      "body": "Card payment through hosted checkout."
     }
   ],
   "faq": [
     {
-      "question": "What counts toward the row limit?",
-      "answer": "Count all candidate rows, even those you exclude or the tool flags. A header marked for skipping doesn’t count."
+      "question": "When do paid allowances reset?",
+      "answer": "They reset monthly from your subscription start date, including on annual plans. If you reach a paid limit, you can still check a batch and print with the free tool."
     },
     {
-      "question": "Would a second download use another paid batch?",
-      "answer": "No. Under the planned terms, one claim for a completed batch would count once. Previews, failed runs and repeat downloads of that result wouldn’t use an allowance."
+      "question": "How do I stop my subscription from renewing?",
+      "answer": "Cancel from your account before renewal. Paid access continues until the end of the period you've already paid for. See [Refunds and Cancellation](/refund/)."
     },
     {
-      "question": "How would renewals work?",
-      "answer": "Subscriptions would renew monthly or annually until cancelled. Cancelling before the next renewal would stop the next charge and leave your remaining batches available through the paid period."
+      "question": "What if the paid service isn't delivered?",
+      "answer": "If an included paid action needs manual fulfillment, we deliver it within two business days or refund it. Use the [contact form](/contact/) with your order reference for help."
     },
     {
-      "question": "How would I request a refund?",
-      "answer": "Send your order reference through the [contact form](/contact/). The [refund policy](/refund/) explains eligibility and deadlines."
+      "question": "Is tax included in the displayed prices?",
+      "answer": "The hosted checkout states any applicable tax before you pay."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
+    "@graph": [
       {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://site.example/"
+        "@type": "SoftwareApplication",
+        "name": "Print Barcode Labels From Excel",
+        "url": "https://site.example/pricing/",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": 0,
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Store Reuse",
+            "price": 9.99,
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": 9.99,
+              "priceCurrency": "USD",
+              "billingDuration": "P1M"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Store Reuse",
+            "price": 99.9,
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": 99.9,
+              "priceCurrency": "USD",
+              "billingDuration": "P1Y"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Team Handoff",
+            "price": 19.99,
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": 19.99,
+              "priceCurrency": "USD",
+              "billingDuration": "P1M"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Team Handoff",
+            "price": 199.9,
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": 199.9,
+              "priceCurrency": "USD",
+              "billingDuration": "P1Y"
+            }
+          }
+        ]
       },
       {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Pricing",
-        "item": "https://site.example/pricing/"
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When do paid allowances reset?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They reset monthly from your subscription start date, including on annual plans. If you reach a paid limit, you can still check a batch and print with the free tool."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I stop my subscription from renewing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cancel from your account before renewal. Paid access continues until the end of the period you've already paid for. See Refunds and Cancellation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if the paid service isn't delivered?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If an included paid action needs manual fulfillment, we deliver it within two business days or refund it. Use the contact form with your order reference for help."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is tax included in the displayed prices?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The hosted checkout states any applicable tax before you pay."
+            }
+          }
+        ]
       }
     ]
   }

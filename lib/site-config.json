@@ -1,7 +1,7 @@
 {
-  "title": "Bulk Barcode Generato",
-  "description": "Choose an ID column in your spreadsheet, review flagged rows, and make printable barcode labels in your browser.",
-  "brandName": "Bulk Barcode Generato",
+  "title": "Print Barcode Labels From Excel",
+  "description": "Match your price list to your receiving sheet and print labels for checked units received.",
+  "brandName": "Print Barcode Labels From Excel",
   "domain": "bulk-barcode-generato.shipsite-preview.dev",
   "language": "en",
   "locales": [],
@@ -9,11 +9,11 @@
   {
     "path": "/",
     "contentKey": "home",
-    "title": "Bulk Barcode Generato | Free Barcode Labels from Spreadsheets",
-    "description": "Bulk Barcode Generato makes free Code 128 label PDFs from a CSV or XLSX column or pasted IDs. Find invalid entries by source row before printing.",
+    "title": "Print Barcode Labels From Excel Free | Receiving Labels",
+    "description": "Print Barcode Labels From Excel free. Match your price list and receiving sheet, review exceptions, and make a PDF for approved units received.",
     "index": true,
     "canonical": "/",
-    "navLabel": "Make labels",
+    "navLabel": "Receiving Label Tool",
     "role": "home",
     "routeArchetype": "home_tool",
     "indexPolicy": "index",
@@ -22,7 +22,7 @@
     "compositionIdOrTemplateFamily": "route:/",
     "coverageMode": "direct_screen",
     "representativeScreenId": null,
-    "designIrHash": "29b2307ea2ad2f6ce00042808d6a94dc1ae2cbeefb487f789aaaa239c80e97b5",
+    "designIrHash": "66b119fceb076e35d173e1dbd82dc9ad38b8795f44bcab9460c98d0ac9cd57b7",
     "requiredStates": [
       "empty",
       "selected_or_uploaded",
@@ -40,15 +40,43 @@
       "download",
       "replace_or_reset"
     ],
-    "copyContractRef": "copy:e3ff67e74629ccf8fb4cce12b5be19ff47e8eb498c375e4bd52322d4aa7af0c1",
+    "copyContractRef": "copy:6f6c5bd2fecf20176cfbf1dd8a1bc916b673cf76ee406c2aa53e9b187ad6bca4",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Print Barcode Labels From Excel | Privacy and File Handling",
+    "description": "See what stays in your browser and what is shared when you sign in, pay, or contact the site.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy and File Handling",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "74d4bed4893fd1d058e746a47c7a96347923211abac5efadfde52a5a03c5caac",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:d53a2f90b531029ff40049b9f860761ab3e6aaaf31aaff1e3efc0698b4eea619",
     "verdict": "not_applicable",
     "lastModified": "2026-12-26"
   },
   {
     "path": "/pricing/",
     "contentKey": "pricing",
-    "title": "Bulk Barcode Generato | Pricing",
-    "description": "Choose a free standard batch, a plan for recurring label jobs, or a one-time purchase for a large spreadsheet.",
+    "title": "Print Barcode Labels From Excel | Pricing",
+    "description": "Print your current batch free. Compare plans for reusing supplier setups and handing work over to another shift.",
     "index": true,
     "canonical": "/pricing/",
     "navLabel": "Pricing",
@@ -60,7 +88,7 @@
     "compositionIdOrTemplateFamily": "route:/pricing/",
     "coverageMode": "direct_screen",
     "representativeScreenId": null,
-    "designIrHash": "3fb4e0878ea864a8f42f1dacaa8609b7fb430af30e429fa6623165e0f083a507",
+    "designIrHash": "72063d6b4bb1400de5bd017474223a0acb7886d42e77d1a465e1a80e9a2791f9",
     "requiredStates": [
       "plans_ready",
       "checkout_unavailable_or_removed"
@@ -69,15 +97,15 @@
       "inspect_plan_limits",
       "select_plan_or_contact"
     ],
-    "copyContractRef": "copy:a780782adb57c7139fda931e584a8c429bcf5cece9fae6f8805aa2a5f4b77f1a",
+    "copyContractRef": "copy:6a864f437a337ff4f38aa2899a6e7d6ed272eaa7b2c23ad12c5d6f47c7129642",
     "verdict": "not_applicable",
     "lastModified": "2026-12-26"
   },
   {
     "path": "/about/",
     "contentKey": "about",
-    "title": "Bulk Barcode Generato | About",
-    "description": "Who runs Bulk Barcode Generato, how it turns stock lists into printable labels, and where its job ends.",
+    "title": "Print Barcode Labels From Excel | About",
+    "description": "Meet the independent tool for shop staff who price and label incoming stock before shelving it.",
     "index": false,
     "canonical": "/about/",
     "navLabel": "About",
@@ -89,7 +117,7 @@
     "compositionIdOrTemplateFamily": "route:/about/",
     "coverageMode": "inherited_template",
     "representativeScreenId": null,
-    "designIrHash": "57c2bf220044631408176875bba2cb77404e6d2739bd8320b8d7f77116f7adfe",
+    "designIrHash": "9a47dc94f64818ec8007fcec9edd103783c3d9392b198d6a6856a8d0a6edf82e",
     "requiredStates": [
       "ready"
     ],
@@ -97,46 +125,19 @@
       "navigate_context",
       "follow_contextual_cta"
     ],
-    "copyContractRef": "copy:ef22c7450092b6f4cf3aee3adf9fdfff58e9a414ebda14cd85992c4bd825d643",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Bulk Barcode Generato | Privacy",
-    "description": "See where your stock files are processed, who handles account and payment data, and how to make a privacy request.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "359299a95226f90e17b180e293686796d3ae20a49b8f66a94ec4839aa7ee6710",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:0421823b111b7af409c00de4240612f2813d0803fa4c039b97038114533e8c3f",
+    "copyContractRef": "copy:663c7a80c7e81dc8cd796ccd97c542815bcd14ae7fb2611dd0dd7e788482c139",
     "verdict": "not_applicable",
     "lastModified": "2026-12-26"
   },
   {
     "path": "/contact/",
     "contentKey": "contact",
-    "title": "Bulk Barcode Generato | Contact",
-    "description": "Send a message about label output, a missing feature, billing or privacy.",
+    "title": "Print Barcode Labels From Excel | Contact",
+    "description": "Send a message about a label result, a receiving workflow, billing, or a privacy request.",
     "index": false,
-    "canonical": "/https://site.example/contact/",
-    "navLabel": "Bulk Barcode Generato | Contact",
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
     "routeArchetype": "article_guide",
     "indexPolicy": "noindex",
     "publicExposure": true,
@@ -144,7 +145,7 @@
     "compositionIdOrTemplateFamily": "route:/contact/",
     "coverageMode": "inherited_template",
     "representativeScreenId": null,
-    "designIrHash": "8988408e7ed8e8f7719bc34d40113964b2acffccba85f8f3b51be3b00acfd94a",
+    "designIrHash": "a87c519acb7fc02a8d88698b4804030f0648ae27080cd80e0c6d322414cc2292",
     "requiredStates": [
       "ready"
     ],
@@ -152,18 +153,19 @@
       "navigate_context",
       "follow_contextual_cta"
     ],
-    "copyContractRef": "copy:bf7c82d1469b5b7375697fda4cc4378de9030929341fb41dd9b51d4ec3d74ac9",
+    "copyContractRef": "copy:a97ac8b62470eee9c76ca18e981315a245e0ce09efad944acdc7e0d52fbbba1c",
     "verdict": "not_applicable",
     "lastModified": "2026-12-26"
   },
   {
     "path": "/terms/",
     "contentKey": "terms",
-    "title": "Terms of Use | Bulk Barcode Generato",
-    "description": "Read the Bulk Barcode Generato terms for using your own IDs, checking label output, and making paid purchases.",
+    "title": "Print Barcode Labels From Excel | Terms",
+    "description": "Read the conditions for using the receiving label tool and its paid services.",
     "index": false,
     "canonical": "/terms/",
-    "navLabel": "Terms of Use | Bulk Barcode Generato",
+    "navLabel": "Terms",
+    "role": "legal",
     "routeArchetype": "legal",
     "indexPolicy": "noindex",
     "publicExposure": true,
@@ -171,7 +173,7 @@
     "compositionIdOrTemplateFamily": "route:/terms/",
     "coverageMode": "inherited_template",
     "representativeScreenId": null,
-    "designIrHash": "a65f91ceb44a4ee7fd40dd9a2e058234925ab250ac29114d905ec9187e0caed9",
+    "designIrHash": "0af1aae959dddaea28a7de5c83e8b0e74251e6a46f1d68d525d80915fde41ca5",
     "requiredStates": [
       "ready"
     ],
@@ -179,18 +181,19 @@
       "navigate_document",
       "return_to_product"
     ],
-    "copyContractRef": "copy:2bb930e9639282e069799907acdf3c874170eefcc71d0a8b9df2c7e004e25cd1",
+    "copyContractRef": "copy:150727d88b681b589285cfc43b47676c058f5793456632c5153783c8be58788b",
     "verdict": "not_applicable",
     "lastModified": "2026-12-26"
   },
   {
     "path": "/cookies/",
     "contentKey": "cookies",
-    "title": "Cookie Policy | Bulk Barcode Generato",
-    "description": "Understand browser cookie settings and where to ask a privacy question about Bulk Barcode Generato.",
+    "title": "Print Barcode Labels From Excel | Cookies and Browser Storage",
+    "description": "See how local spreadsheet processing differs from site storage, what clearing site data can affect, and where downloaded label PDFs remain.",
     "index": false,
     "canonical": "/cookies/",
-    "navLabel": "Cookie Policy | Bulk Barcode Generato",
+    "navLabel": "Cookies and Browser Storage",
+    "role": "legal",
     "routeArchetype": "legal",
     "indexPolicy": "noindex",
     "publicExposure": true,
@@ -198,7 +201,7 @@
     "compositionIdOrTemplateFamily": "route:/cookies/",
     "coverageMode": "inherited_template",
     "representativeScreenId": null,
-    "designIrHash": "3aa6c0ca705c2726d089dd94dbe2c606cdf000153fd4afcac4c2ca863cca9634",
+    "designIrHash": "e27fe34d7f2b212d2abb2d67ec28ca5dc7a5cfce51c8dff5b0139c4aece09f6e",
     "requiredStates": [
       "ready"
     ],
@@ -206,18 +209,19 @@
       "navigate_document",
       "return_to_product"
     ],
-    "copyContractRef": "copy:30c3d93e50ed8f0e41b2a8f9b7113da9c05a52acd7144c4727f03ce93dc293d5",
+    "copyContractRef": "copy:87187d3d3522065d36588736974dc8aba50a561e15681c39ea4cd7b8029df357",
     "verdict": "not_applicable",
     "lastModified": "2026-12-26"
   },
   {
     "path": "/refund/",
     "contentKey": "refund",
-    "title": "Refund Policy | Bulk Barcode Generato",
-    "description": "Find out how to request a refund from Bulk Barcode Generato and what to do about a future renewal.",
+    "title": "Print Barcode Labels From Excel | Refunds and Cancellation",
+    "description": "Find out how to request cancellation or ask for a billing review, and what details to include when you report a charge.",
     "index": false,
     "canonical": "/refund/",
-    "navLabel": "Refund Policy | Bulk Barcode Generato",
+    "navLabel": "Refunds and Cancellation",
+    "role": "legal",
     "routeArchetype": "legal",
     "indexPolicy": "noindex",
     "publicExposure": true,
@@ -225,7 +229,7 @@
     "compositionIdOrTemplateFamily": "route:/refund/",
     "coverageMode": "inherited_template",
     "representativeScreenId": null,
-    "designIrHash": "8ae793f9e631696ddcb5bfa853eefaae54b5cd66cda724d69ce4f9d83f6578fd",
+    "designIrHash": "5627aeb930edc95a2d5766fee48a5aa2cdb1e879c9e99d399a24be233cf82ce1",
     "requiredStates": [
       "ready"
     ],
@@ -233,14 +237,14 @@
       "navigate_document",
       "return_to_product"
     ],
-    "copyContractRef": "copy:2ce7b3395fe8b5f2c17f68b9dcd61318e07583ed5f315bcd579697492f859826",
+    "copyContractRef": "copy:0c9dbc09de119122b19deeadbf0ddca5ae81683056e0faf91017ce1b824bf2eb",
     "verdict": "not_applicable",
     "lastModified": "2026-12-26"
   }
 ],
   "nav": [
   {
-    "label": "Make labels",
+    "label": "Receiving Label Tool",
     "href": "/"
   },
   {
@@ -251,50 +255,56 @@
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#ffda49",
+  "background": "#f4f7f5",
   "surface": "#ffffff",
   "text": "#102d26",
-  "accent": "#005441",
-  "font": "system-ui, sans-serif"
+  "accent": "#005843",
+  "font": "Asap, sans-serif"
 },
   "visual": {
-  "dataDisplay": "",
   "sectionSequence": [],
   "density": "comfortable",
   "motion": "responsive",
   "motionMotifs": [],
-  "typeScale": 1.28,
+  "typeScale": 1.25,
   "headingWeight": 800,
   "headingCase": "none",
   "contentMeasure": 80,
   "maxWidth": 1200,
   "colors": {
-    "background": "#ffda49",
+    "background": "#f4f7f5",
     "surface": "#ffffff",
     "text": "#102d26",
-    "accent": "#005441",
-    "secondary": "#fff3bf",
+    "accent": "#005843",
+    "secondary": "#ffd942",
     "gradient": {
       "angle": 195,
-      "from": "#e0ca48",
-      "to": "#b3b247"
+      "from": "#d7e4e0",
+      "to": "#abc7c0"
     },
-    "font": "'Public Sans', sans-serif",
-    "headingFont": "'Barlow Semi Condensed', sans-serif"
+    "font": "Asap, sans-serif",
+    "headingFont": "Asap, sans-serif"
   },
   "variantDefaults": {},
   "aestheticDirection": "",
   "customDialect": {
     "space": {
       "related": 1,
-      "group": 1,
+      "group": 1.1,
       "section": 1
+    },
+    "headingTracking": "-0.03em",
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.8,
+      "distance": 0.8,
+      "ease": "ease-out"
     }
   },
   "firstScreenBrief": "",
   "brandVoice": {
-    "headline": "Check the right IDs",
-    "lede": "Get a paginated Code 128 label PDF for A4 or Letter paper."
+    "headline": "Five ordered, only two labels",
+    "lede": "Match the price list to this delivery and print one barcode label for each approved unit received."
   },
   "signatureObject": "",
   "subjectInventory": []
@@ -307,39 +317,48 @@
         "type": "nav"
       },
       {
-        "type": "stack",
+        "type": "group",
         "children": [
           {
             "type": "hero"
           },
           {
             "type": "tool",
-            "variant": "黄行与实签同步选中",
+            "variant": "黄底双表原位转白签",
             "source": "tool",
-            "capability": "labels"
+            "capability": "receive"
           }
         ]
       },
       {
         "type": "steps",
-        "source": "workflow"
+        "source": "columns"
       },
       {
-        "type": "group",
+        "type": "prose",
+        "source": "exceptions"
+      },
+      {
+        "type": "row",
         "children": [
           {
-            "type": "prose",
-            "source": "printing"
+            "type": "steps",
+            "source": "printing",
+            "span": 7
           },
           {
             "type": "media",
-            "source": "printing"
+            "source": "printing",
+            "span": 5
           }
         ]
       },
       {
+        "type": "faq"
+      },
+      {
         "type": "actions",
-        "source": "next-batch"
+        "source": "start"
       },
       {
         "type": "footer"
@@ -368,8 +387,11 @@
           "mobilePresentation": "cards"
         },
         {
-          "type": "faq",
-          "source": "faq"
+          "type": "prose",
+          "source": "payment"
+        },
+        {
+          "type": "faq"
         },
         {
           "type": "footer"
@@ -393,7 +415,11 @@
         },
         {
           "type": "prose",
-          "source": "ownership"
+          "source": "scope"
+        },
+        {
+          "type": "prose",
+          "source": "operator"
         },
         {
           "type": "footer"
@@ -413,15 +439,19 @@
         },
         {
           "type": "actions",
-          "variant": "联系表单 data-shipsite-contact 与发送状态"
+          "variant": "内嵌联系表单与状态"
         },
         {
           "type": "prose",
-          "source": "what-to-include"
+          "source": "receiving"
         },
         {
           "type": "prose",
-          "source": "what-to-leave-out"
+          "source": "account"
+        },
+        {
+          "type": "prose",
+          "source": "scope"
         },
         {
           "type": "footer"
@@ -441,11 +471,11 @@
         },
         {
           "type": "prose",
-          "source": "tool-data"
+          "source": "local"
         },
         {
           "type": "prose",
-          "source": "account-payment"
+          "source": "account"
         },
         {
           "type": "prose",
@@ -473,11 +503,19 @@
         },
         {
           "type": "prose",
-          "source": "output-checks"
+          "source": "warranty"
         },
         {
           "type": "prose",
-          "source": "paid-use"
+          "source": "liability"
+        },
+        {
+          "type": "prose",
+          "source": "termination"
+        },
+        {
+          "type": "prose",
+          "source": "independence"
         },
         {
           "type": "footer"
@@ -497,15 +535,15 @@
         },
         {
           "type": "prose",
-          "source": "browser-settings"
+          "source": "local-processing"
         },
         {
           "type": "prose",
-          "source": "other-sites"
+          "source": "clear-site-data"
         },
         {
           "type": "prose",
-          "source": "privacy-questions"
+          "source": "downloaded-files"
         },
         {
           "type": "footer"
@@ -525,15 +563,15 @@
         },
         {
           "type": "prose",
-          "source": "request"
+          "source": "cancellation"
         },
         {
           "type": "prose",
-          "source": "renewals"
+          "source": "refunds"
         },
         {
           "type": "prose",
-          "source": "rights"
+          "source": "billing-terms"
         },
         {
           "type": "footer"
@@ -549,39 +587,48 @@
           "type": "nav"
         },
         {
-          "type": "stack",
+          "type": "group",
           "children": [
             {
               "type": "hero"
             },
             {
               "type": "tool",
-              "variant": "黄行与实签同步选中",
+              "variant": "黄底双表原位转白签",
               "source": "tool",
-              "capability": "labels"
+              "capability": "receive"
             }
           ]
         },
         {
           "type": "steps",
-          "source": "workflow"
+          "source": "columns"
         },
         {
-          "type": "group",
+          "type": "prose",
+          "source": "exceptions"
+        },
+        {
+          "type": "row",
           "children": [
             {
-              "type": "prose",
-              "source": "printing"
+              "type": "steps",
+              "source": "printing",
+              "span": 7
             },
             {
               "type": "media",
-              "source": "printing"
+              "source": "printing",
+              "span": 5
             }
           ]
         },
         {
+          "type": "faq"
+        },
+        {
           "type": "actions",
-          "source": "next-batch"
+          "source": "start"
         },
         {
           "type": "footer"
@@ -593,139 +640,103 @@
   "capabilities": [],
   "toolSpecs": [
   {
-    "id": "labels",
-    "title": "Make barcode labels",
-    "jtbd": "Turn a selected column from CSV or XLSX, or pasted IDs, into a paginated Code 128 label PDF for A4 or Letter while preserving source rows and flagging invalid IDs.",
+    "id": "receive",
+    "title": "Receiving Label Tool",
+    "jtbd": "Match XLSX or CSV price and receipt sheets by SKU or barcode, isolate unresolved matches, price and quantity exceptions, and render a printable label PDF with one label for each approved unit actually received.",
     "inputs": [
       {
-        "id": "mode",
-        "kind": "select",
-        "label": "Input",
-        "required": true,
-        "options": [
-          {
-            "value": "paste",
-            "label": "Paste IDs"
-          },
-          {
-            "value": "file",
-            "label": "CSV or XLSX file"
-          }
-        ]
-      },
-      {
-        "id": "ids",
-        "kind": "text",
-        "label": "One ID per line",
-        "multiline": true,
-        "typical": {
-          "kind": "text",
-          "profile": "100 inventory IDs separated by newlines"
-        }
-      },
-      {
-        "id": "file",
+        "id": "prices",
         "kind": "file",
-        "label": "Choose file",
-        "help": "Choose the ID column in #column after import. Review [data-tool-output] and download with .ss-primary.",
+        "label": "Product price list",
         "required": true,
         "typical": {
           "kind": "document",
-          "profile": "1000 rows of inventory in five CSV or XLSX columns"
+          "profile": "CSV or XLSX price list, 5000 rows, 300 KB with SKU, barcode, name and price"
         }
       },
       {
-        "id": "paper",
-        "kind": "select",
-        "label": "Paper",
+        "id": "delivery",
+        "kind": "file",
+        "label": "Receiving sheet",
         "required": true,
-        "options": [
-          {
-            "value": "A4",
-            "label": "A4"
-          },
-          {
-            "value": "Letter",
-            "label": "Letter"
-          }
-        ]
+        "typical": {
+          "kind": "document",
+          "profile": "CSV or XLSX receipt, 200 rows, 20 KB with SKU and received quantity"
+        }
       }
     ],
     "output": {
-      "label": "Label PDF",
-      "description": "Print pages with source row review and flagged IDs."
+      "label": "Printable label PDF",
+      "description": "逐行核对、获准行与件数、异常原因、逐件矢量条码预览和分页下载打印。"
     },
     "acceptance": [
       {
-        "id": "paste",
-        "given": {
-          "mode": "paste",
-          "ids": "00123\nBIN-B2",
-          "paper": "A4"
-        },
-        "expect": [],
-        "actions": [
+        "id": "partial",
+        "given": {},
+        "expect": [
           {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "00123"
+            "kind": "contains",
+            "value": "0042"
           },
           {
-            "do": "download",
-            "target": ".ss-primary",
-            "type": "pdf"
+            "kind": "contains",
+            "value": "3 rows to review"
+          },
+          {
+            "kind": "contains",
+            "value": "3.50"
           }
-        ]
-      },
-      {
-        "id": "column",
-        "given": {
-          "mode": "file",
-          "paper": "Letter"
-        },
-        "expect": [],
+        ],
         "actions": [
           {
-            "do": "select",
-            "target": "#column",
-            "value": "B"
+            "do": "click",
+            "target": "@primary"
           },
           {
             "do": "assert-text",
             "target": "[data-tool-output]",
-            "contains": "2"
+            "contains": "2 labels"
+          },
+          {
+            "do": "click",
+            "target": "Make printable label PDF"
           },
           {
             "do": "download",
-            "target": ".ss-primary",
+            "target": "Download PDF",
             "type": "pdf"
           }
         ],
         "files": {
-          "file": {
-            "name": "stock.csv",
+          "prices": {
+            "name": "prices.csv",
             "mimeType": "text/csv",
-            "base64": "YSxiCjEsMgo="
+            "base64": "U0tVLEJhcmNvZGUsTmFtZSxQcmljZQowMDQyLDAwNDIsVGVhLDMuNTAKWCxYLEN1cCwwLjk5ClksWSxNaWxrLGJhZAo="
+          },
+          "delivery": {
+            "name": "delivery.csv",
+            "mimeType": "text/csv",
+            "base64": "U0tVLFJlY2VpdmVkLE9yZGVyZWQKMDA0MiwyLDUKWiwxLDEKWCwwLDEKWSwzLDMK"
           }
         }
       }
     ],
     "execution": "client",
     "privacy": "in-browser",
-    "privacyNote": "Local browser processing with bundled spreadsheet, barcode and PDF libraries; no stock rows sent."
+    "privacyNote": "本站提供 SheetJS CE、JsBarcode 和 jsPDF，原表与成品不上传。"
   }
 ],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Turn a selected column from CSV or XLSX, or pasted IDs, into a paginated Code 128 label PDF for A4 or Letter while preserving source rows and flagging invalid IDs."],"requiresAuth":true,"requiresBilling":false},
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Match XLSX or CSV price and receipt sheets by SKU or barcode, isolate unresolved matches, price and quantity exceptions, and render a printable label PDF with one label for each approved unit actually received."],"requiresAuth":true,"requiresBilling":false},
   "publicSalesAllowed": false,
   "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"],"reviewPricing":true},
   "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
-  "demandSelectionHash": "1c4e9ce855bc57f4e71a4e04e1a4af5e64308a8828e0f310a12acc79edb53e45",
+  "demandSelectionHash": "d59e7e3ae1f61f54f0c6a6c50c61597d99c97c26cc6a1be6e48502893b3d9afd",
   "assetPlan": [
   {
-    "path": "/images/entities/batches.svg",
-    "subject": "Batches",
+    "path": "/images/entities/saved-presets.svg",
+    "subject": "Saved presets",
     "purpose": "",
-    "alt": "Batches",
+    "alt": "Saved presets",
     "source": "ai-generated-original",
     "sourcePage": null,
     "license": "ai-generated-original",
@@ -734,16 +745,16 @@
     "role": "entity-icon",
     "route": null,
     "sectionId": null,
-    "recordKey": "Batches",
+    "recordKey": "Saved presets",
     "generatedSvg": null,
     "generationPrompt": null,
     "fallbackQuery": null
   },
   {
-    "path": "/images/entities/max-rows-per-batch.svg",
-    "subject": "Max rows per batch",
+    "path": "/images/entities/preset-assisted-batches-per-month.svg",
+    "subject": "Preset-assisted batches per month",
     "purpose": "",
-    "alt": "Max rows per batch",
+    "alt": "Preset-assisted batches per month",
     "source": "ai-generated-original",
     "sourcePage": null,
     "license": "ai-generated-original",
@@ -752,16 +763,16 @@
     "role": "entity-icon",
     "route": null,
     "sectionId": null,
-    "recordKey": "Max rows per batch",
+    "recordKey": "Preset-assisted batches per month",
     "generatedSvg": null,
     "generationPrompt": null,
     "fallbackQuery": null
   },
   {
-    "path": "/images/entities/saved-mappings.svg",
-    "subject": "Saved mappings",
+    "path": "/images/entities/seats.svg",
+    "subject": "Seats",
     "purpose": "",
-    "alt": "Saved mappings",
+    "alt": "Seats",
     "source": "ai-generated-original",
     "sourcePage": null,
     "license": "ai-generated-original",
@@ -770,16 +781,16 @@
     "role": "entity-icon",
     "route": null,
     "sectionId": null,
-    "recordKey": "Saved mappings",
+    "recordKey": "Seats",
     "generatedSvg": null,
     "generationPrompt": null,
     "fallbackQuery": null
   },
   {
-    "path": "/images/entities/extra-label-sizes.svg",
-    "subject": "Extra label sizes",
+    "path": "/images/entities/handoff-reports-per-month.svg",
+    "subject": "Handoff reports per month",
     "purpose": "",
-    "alt": "Extra label sizes",
+    "alt": "Handoff reports per month",
     "source": "ai-generated-original",
     "sourcePage": null,
     "license": "ai-generated-original",
@@ -788,55 +799,42 @@
     "role": "entity-icon",
     "route": null,
     "sectionId": null,
-    "recordKey": "Extra label sizes",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/reconciliation-files-with-the-one-time-purchase.svg",
-    "subject": "Reconciliation files with the one-time purchase",
-    "purpose": "",
-    "alt": "Reconciliation files with the one-time purchase",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Reconciliation files with the one-time purchase",
+    "recordKey": "Handoff reports per month",
     "generatedSvg": null,
     "generationPrompt": null,
     "fallbackQuery": null
   }
 ],
-  "recipeCss": ":root{--background:#ffda49;--surface:#fff;--surface-alt:#fff3bf;--accent:#005441;--on-accent:#fff;--text:#102d26;--line:#49665e;--radius:10px}body{background:var(--background);color:var(--text);font-family:'Public Sans',sans-serif;font-variant-numeric:tabular-nums}h1,h2,h3,.ss-brand{font-family:'Barlow Semi Condensed',sans-serif;font-weight:800;letter-spacing:-.025em}.ss-tool{background:white;border-radius:16px}.ss-primary{background:var(--accent);color:white}.ss-primary:hover{background:#003e31}.ss-primary:active{background:#00251c}.ss-secondary,textarea,input,select,.ss-drop{background:white;color:var(--text);border:2px solid var(--line);border-radius:var(--radius);accent-color:var(--accent)}select{appearance:none;font-weight:700}.ss-drop{border-style:dashed}.ss-drop.drag-over{border-style:solid;background:#ffda49}:is(.ss-secondary,textarea,select,input,.ss-drop,summary):hover{background:#fff3bf}:is(.ss-secondary,summary):active{background:#ffda49}.ss-primary[aria-disabled=true],:is(button,input,textarea,select):disabled{background:#bcdcd0;color:#264339}:focus-visible{outline:3px solid #102d26;outline-offset:3px}button:active{transform:translateY(2px)}progress{accent-color:var(--accent)}[data-tool-output]{animation:proof 160ms ease-out}@keyframes proof{from{opacity:0;transform:translateY(5px)}}@media(prefers-reduced-motion:reduce){[data-tool-output]{animation:none}}",
+  "recipeCss": ":root{--background:#f4f7f5;--surface:#ffffff;--surface-alt:#ffd942;--accent:#005843;--on-accent:#ffffff;--text:#102d26;--line:#54675e;--radius:12px}body{font-family:Asap,sans-serif;background:var(--background);color:var(--text);line-height:1.55}h1,h2,h3{font-weight:800;letter-spacing:-.03em}a,summary{color:#004636;text-decoration:underline}.ss-tool{background:#ffd942;border-radius:20px;border:0}.ss-drop{background:white;border:2px dashed #54675e;border-radius:10px;text-align:center}.ss-drop:hover,.ss-drop.drag-over,select:hover,input:hover{background:#def5eb;border-color:#005843}button,select,input,textarea{font:inherit;border-radius:8px}select,input,textarea,.ss-secondary{background:white;border:2px solid #005843;color:#005843}.ss-primary,.ss-drop .ss-secondary{background:#005843;color:white}button:hover,.ss-primary:hover,.ss-secondary:hover,.ss-drop .ss-secondary:hover{background:#00382b;color:white}button:active,.ss-primary:active,.ss-drop .ss-secondary:active{background:#002019;color:white;transform:translateY(2px)}:focus-visible{outline:3px solid #102d26;outline-offset:3px}button:disabled,.ss-primary[aria-disabled=true]{background:#b6cdad;color:#233f33}a:hover,summary:hover{color:#102d26}progress,input[type=checkbox]{accent-color:var(--accent)}[data-tool-output]{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}[data-state=success] [data-tool-output]{animation:land .18s ease-out}@keyframes land{from{opacity:0;transform:translateY(5px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
   "executableCapabilityIds": [
-    "labels"
+    "receive"
   ],
   "authE2E": false,
   "billingE2E": false,
   "backendMode": "WORKER_REQUIRED"
 },
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;700&display=swap"],
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Asap:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
   {
-    "title": "Labels",
+    "title": "Receiving",
     "links": [
       {
-        "label": "Make labels",
+        "label": "Receiving Label Tool",
         "href": "/"
       },
       {
         "label": "Pricing",
         "href": "/pricing/"
-      },
+      }
+    ]
+  },
+  {
+    "title": "Site",
+    "links": [
       {
         "label": "About",
         "href": "/about/"
@@ -844,30 +842,25 @@
       {
         "label": "Contact",
         "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Policies",
-    "links": [
+      },
       {
-        "label": "Privacy",
+        "label": "Privacy and File Handling",
         "href": "/privacy/"
       },
       {
-        "label": "Terms of Use",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie Policy",
+        "label": "Cookies and Browser Storage",
         "href": "/cookies/"
       },
       {
-        "label": "Refund Policy",
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Refunds and Cancellation",
         "href": "/refund/"
       }
     ]
   }
 ],
-  "footerNote": "An independent tool, not affiliated with Avery."
+  "footerNote": "Independent of Microsoft and the label brands mentioned here."
 }

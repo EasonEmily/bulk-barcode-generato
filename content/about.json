@@ -1,37 +1,24 @@
 {
-  "title": "Bulk Barcode Generato | About",
-  "description": "Who runs Bulk Barcode Generato, how it turns stock lists into printable labels, and where its job ends.",
-  "h1": "About",
-  "heroText": "Bulk Barcode Generato is for shop and stockroom staff who already track items in a spreadsheet and need labels for physical inventory.",
+  "title": "Print Barcode Labels From Excel | About",
+  "description": "Meet the independent tool for shop staff who price and label incoming stock before shelving it.",
+  "h1": "About the receiving label tool",
+  "heroText": "Print Barcode Labels From Excel is for independent shops that put price labels on incoming stock before it goes on the shelf.",
   "ctas": [],
   "sections": [
     {
       "id": "method",
-      "title": "Labels for what arrived",
-      "body": "If a carton holds six blue mugs, the [label tool](/) can match the mug ID on your delivery sheet to your price list and print six copies. It uses the numbers you supply. It doesn’t issue product codes or update your inventory."
+      "title": "From records to labels",
+      "body": "The [receiving label tool](/) compares the shop's price and receiving records in the browser and turns the approved rows into a printable label PDF. Large spreadsheets can be harder to process on devices with limited memory."
     },
     {
-      "id": "ownership",
+      "id": "scope",
+      "title": "What stays with your shop",
+      "body": "The tool doesn't post stock movements or decide which selling price your shop should use. Make those changes in the records you already use to run the store."
+    },
+    {
+      "id": "operator",
       "title": "Who runs the site",
-      "body": "Bulk Barcode Generato is independent and run by its owner, with no affiliation to the brands mentioned here. Read the [privacy policy](/privacy/) to see what stays in your browser."
+      "body": "This is an independent site run by its owner. It is not affiliated with the brands it names. Tell the owner about a receiving workflow through the [contact form](/contact/)."
     }
-  ],
-  "schema": {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://site.example/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "About",
-        "item": "https://site.example/about/"
-      }
-    ]
-  }
+  ]
 }
