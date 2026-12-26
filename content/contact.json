@@ -1,0 +1,29 @@
+{
+  "title": "Bulk Barcode Generato | Contact",
+  "description": "Send a message about label output, a missing feature, billing or privacy.",
+  "h1": "Contact",
+  "heroText": "Use the form to send the owner a message about Bulk Barcode Generato.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-include",
+      "title": "Help us reproduce the problem",
+      "body": "Tell us what you entered in the [label tool](/) and what came out. A made-up example like “00123 printed as 123” helps us check the same steps.",
+      "items": [
+        {
+          "title": "Feature requests",
+          "body": "Describe the job you couldn’t finish, such as fitting labels to a particular sheet size."
+        },
+        {
+          "title": "Billing or privacy",
+          "body": "For a charge, include the order reference. For a privacy request, tell us which details you want to review, correct or delete."
+        }
+      ]
+    },
+    {
+      "id": "what-to-leave-out",
+      "title": "Keep private details out",
+      "body": "Leave out real stock files, passwords and card details. We can help with the PDF, but we can’t issue product numbers or service printers."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Bulk Barcode Generato | About",
+  "description": "Who runs Bulk Barcode Generato, how it turns stock lists into printable labels, and where its job ends.",
+  "h1": "About",
+  "heroText": "Bulk Barcode Generato is for shop and stockroom staff who already track items in a spreadsheet and need labels for physical inventory.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "method",
+      "title": "Labels for what arrived",
+      "body": "If a carton holds six blue mugs, the [label tool](/) can match the mug ID on your delivery sheet to your price list and print six copies. It uses the numbers you supply. It doesn’t issue product codes or update your inventory."
+    },
+    {
+      "id": "ownership",
+      "title": "Who runs the site",
+      "body": "Bulk Barcode Generato is independent and run by its owner, with no affiliation to the brands mentioned here. Read the [privacy policy](/privacy/) to see what stays in your browser."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About",
+        "item": "https://site.example/about/"
+      }
+    ]
+  }
+}

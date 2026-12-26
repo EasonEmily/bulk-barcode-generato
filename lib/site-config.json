@@ -1,0 +1,873 @@
+{
+  "title": "Bulk Barcode Generato",
+  "description": "Choose an ID column in your spreadsheet, review flagged rows, and make printable barcode labels in your browser.",
+  "brandName": "Bulk Barcode Generato",
+  "domain": "bulk-barcode-generato.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Bulk Barcode Generato | Free Barcode Labels from Spreadsheets",
+    "description": "Bulk Barcode Generato makes free Code 128 label PDFs from a CSV or XLSX column or pasted IDs. Find invalid entries by source row before printing.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Make labels",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "29b2307ea2ad2f6ce00042808d6a94dc1ae2cbeefb487f789aaaa239c80e97b5",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:e3ff67e74629ccf8fb4cce12b5be19ff47e8eb498c375e4bd52322d4aa7af0c1",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Bulk Barcode Generato | Pricing",
+    "description": "Choose a free standard batch, a plan for recurring label jobs, or a one-time purchase for a large spreadsheet.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "3fb4e0878ea864a8f42f1dacaa8609b7fb430af30e429fa6623165e0f083a507",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:a780782adb57c7139fda931e584a8c429bcf5cece9fae6f8805aa2a5f4b77f1a",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "Bulk Barcode Generato | About",
+    "description": "Who runs Bulk Barcode Generato, how it turns stock lists into printable labels, and where its job ends.",
+    "index": false,
+    "canonical": "/about/",
+    "navLabel": "About",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/about/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "57c2bf220044631408176875bba2cb77404e6d2739bd8320b8d7f77116f7adfe",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:ef22c7450092b6f4cf3aee3adf9fdfff58e9a414ebda14cd85992c4bd825d643",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Bulk Barcode Generato | Privacy",
+    "description": "See where your stock files are processed, who handles account and payment data, and how to make a privacy request.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "359299a95226f90e17b180e293686796d3ae20a49b8f66a94ec4839aa7ee6710",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:0421823b111b7af409c00de4240612f2813d0803fa4c039b97038114533e8c3f",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Bulk Barcode Generato | Contact",
+    "description": "Send a message about label output, a missing feature, billing or privacy.",
+    "index": false,
+    "canonical": "/https://site.example/contact/",
+    "navLabel": "Bulk Barcode Generato | Contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "8988408e7ed8e8f7719bc34d40113964b2acffccba85f8f3b51be3b00acfd94a",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:bf7c82d1469b5b7375697fda4cc4378de9030929341fb41dd9b51d4ec3d74ac9",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Use | Bulk Barcode Generato",
+    "description": "Read the Bulk Barcode Generato terms for using your own IDs, checking label output, and making paid purchases.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms of Use | Bulk Barcode Generato",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "a65f91ceb44a4ee7fd40dd9a2e058234925ab250ac29114d905ec9187e0caed9",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:2bb930e9639282e069799907acdf3c874170eefcc71d0a8b9df2c7e004e25cd1",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookie Policy | Bulk Barcode Generato",
+    "description": "Understand browser cookie settings and where to ask a privacy question about Bulk Barcode Generato.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Cookie Policy | Bulk Barcode Generato",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "3aa6c0ca705c2726d089dd94dbe2c606cdf000153fd4afcac4c2ca863cca9634",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:30c3d93e50ed8f0e41b2a8f9b7113da9c05a52acd7144c4727f03ce93dc293d5",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Refund Policy | Bulk Barcode Generato",
+    "description": "Find out how to request a refund from Bulk Barcode Generato and what to do about a future renewal.",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "Refund Policy | Bulk Barcode Generato",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "8ae793f9e631696ddcb5bfa853eefaae54b5cd66cda724d69ce4f9d83f6578fd",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:2ce7b3395fe8b5f2c17f68b9dcd61318e07583ed5f315bcd579697492f859826",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  }
+],
+  "nav": [
+  {
+    "label": "Make labels",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#ffda49",
+  "surface": "#ffffff",
+  "text": "#102d26",
+  "accent": "#005441",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "dataDisplay": "",
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "responsive",
+  "motionMotifs": [],
+  "typeScale": 1.28,
+  "headingWeight": 800,
+  "headingCase": "none",
+  "contentMeasure": 80,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#ffda49",
+    "surface": "#ffffff",
+    "text": "#102d26",
+    "accent": "#005441",
+    "secondary": "#fff3bf",
+    "gradient": {
+      "angle": 195,
+      "from": "#e0ca48",
+      "to": "#b3b247"
+    },
+    "font": "'Public Sans', sans-serif",
+    "headingFont": "'Barlow Semi Condensed', sans-serif"
+  },
+  "variantDefaults": {},
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1,
+      "section": 1
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Check the right IDs",
+    "lede": "Get a paginated Code 128 label PDF for A4 or Letter paper."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "stack",
+        "children": [
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "variant": "黄行与实签同步选中",
+            "source": "tool",
+            "capability": "labels"
+          }
+        ]
+      },
+      {
+        "type": "steps",
+        "source": "workflow"
+      },
+      {
+        "type": "group",
+        "children": [
+          {
+            "type": "prose",
+            "source": "printing"
+          },
+          {
+            "type": "media",
+            "source": "printing"
+          }
+        ]
+      },
+      {
+        "type": "actions",
+        "source": "next-batch"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "cards",
+          "source": "plans"
+        },
+        {
+          "type": "table",
+          "source": "comparison",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/about/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "method"
+        },
+        {
+          "type": "prose",
+          "source": "ownership"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "actions",
+          "variant": "联系表单 data-shipsite-contact 与发送状态"
+        },
+        {
+          "type": "prose",
+          "source": "what-to-include"
+        },
+        {
+          "type": "prose",
+          "source": "what-to-leave-out"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "tool-data"
+        },
+        {
+          "type": "prose",
+          "source": "account-payment"
+        },
+        {
+          "type": "prose",
+          "source": "rights"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "acceptable-use"
+        },
+        {
+          "type": "prose",
+          "source": "output-checks"
+        },
+        {
+          "type": "prose",
+          "source": "paid-use"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "browser-settings"
+        },
+        {
+          "type": "prose",
+          "source": "other-sites"
+        },
+        {
+          "type": "prose",
+          "source": "privacy-questions"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "request"
+        },
+        {
+          "type": "prose",
+          "source": "renewals"
+        },
+        {
+          "type": "prose",
+          "source": "rights"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "stack",
+          "children": [
+            {
+              "type": "hero"
+            },
+            {
+              "type": "tool",
+              "variant": "黄行与实签同步选中",
+              "source": "tool",
+              "capability": "labels"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "source": "workflow"
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "prose",
+              "source": "printing"
+            },
+            {
+              "type": "media",
+              "source": "printing"
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "source": "next-batch"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "labels",
+    "title": "Make barcode labels",
+    "jtbd": "Turn a selected column from CSV or XLSX, or pasted IDs, into a paginated Code 128 label PDF for A4 or Letter while preserving source rows and flagging invalid IDs.",
+    "inputs": [
+      {
+        "id": "mode",
+        "kind": "select",
+        "label": "Input",
+        "required": true,
+        "options": [
+          {
+            "value": "paste",
+            "label": "Paste IDs"
+          },
+          {
+            "value": "file",
+            "label": "CSV or XLSX file"
+          }
+        ]
+      },
+      {
+        "id": "ids",
+        "kind": "text",
+        "label": "One ID per line",
+        "multiline": true,
+        "typical": {
+          "kind": "text",
+          "profile": "100 inventory IDs separated by newlines"
+        }
+      },
+      {
+        "id": "file",
+        "kind": "file",
+        "label": "Choose file",
+        "help": "Choose the ID column in #column after import. Review [data-tool-output] and download with .ss-primary.",
+        "required": true,
+        "typical": {
+          "kind": "document",
+          "profile": "1000 rows of inventory in five CSV or XLSX columns"
+        }
+      },
+      {
+        "id": "paper",
+        "kind": "select",
+        "label": "Paper",
+        "required": true,
+        "options": [
+          {
+            "value": "A4",
+            "label": "A4"
+          },
+          {
+            "value": "Letter",
+            "label": "Letter"
+          }
+        ]
+      }
+    ],
+    "output": {
+      "label": "Label PDF",
+      "description": "Print pages with source row review and flagged IDs."
+    },
+    "acceptance": [
+      {
+        "id": "paste",
+        "given": {
+          "mode": "paste",
+          "ids": "00123\nBIN-B2",
+          "paper": "A4"
+        },
+        "expect": [],
+        "actions": [
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "00123"
+          },
+          {
+            "do": "download",
+            "target": ".ss-primary",
+            "type": "pdf"
+          }
+        ]
+      },
+      {
+        "id": "column",
+        "given": {
+          "mode": "file",
+          "paper": "Letter"
+        },
+        "expect": [],
+        "actions": [
+          {
+            "do": "select",
+            "target": "#column",
+            "value": "B"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "2"
+          },
+          {
+            "do": "download",
+            "target": ".ss-primary",
+            "type": "pdf"
+          }
+        ],
+        "files": {
+          "file": {
+            "name": "stock.csv",
+            "mimeType": "text/csv",
+            "base64": "YSxiCjEsMgo="
+          }
+        }
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Local browser processing with bundled spreadsheet, barcode and PDF libraries; no stock rows sent."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Turn a selected column from CSV or XLSX, or pasted IDs, into a paginated Code 128 label PDF for A4 or Letter while preserving source rows and flagging invalid IDs."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"],"reviewPricing":true},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "1c4e9ce855bc57f4e71a4e04e1a4af5e64308a8828e0f310a12acc79edb53e45",
+  "assetPlan": [
+  {
+    "path": "/images/entities/batches.svg",
+    "subject": "Batches",
+    "purpose": "",
+    "alt": "Batches",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Batches",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/max-rows-per-batch.svg",
+    "subject": "Max rows per batch",
+    "purpose": "",
+    "alt": "Max rows per batch",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Max rows per batch",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/saved-mappings.svg",
+    "subject": "Saved mappings",
+    "purpose": "",
+    "alt": "Saved mappings",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Saved mappings",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/extra-label-sizes.svg",
+    "subject": "Extra label sizes",
+    "purpose": "",
+    "alt": "Extra label sizes",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Extra label sizes",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/reconciliation-files-with-the-one-time-purchase.svg",
+    "subject": "Reconciliation files with the one-time purchase",
+    "purpose": "",
+    "alt": "Reconciliation files with the one-time purchase",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Reconciliation files with the one-time purchase",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#ffda49;--surface:#fff;--surface-alt:#fff3bf;--accent:#005441;--on-accent:#fff;--text:#102d26;--line:#49665e;--radius:10px}body{background:var(--background);color:var(--text);font-family:'Public Sans',sans-serif;font-variant-numeric:tabular-nums}h1,h2,h3,.ss-brand{font-family:'Barlow Semi Condensed',sans-serif;font-weight:800;letter-spacing:-.025em}.ss-tool{background:white;border-radius:16px}.ss-primary{background:var(--accent);color:white}.ss-primary:hover{background:#003e31}.ss-primary:active{background:#00251c}.ss-secondary,textarea,input,select,.ss-drop{background:white;color:var(--text);border:2px solid var(--line);border-radius:var(--radius);accent-color:var(--accent)}select{appearance:none;font-weight:700}.ss-drop{border-style:dashed}.ss-drop.drag-over{border-style:solid;background:#ffda49}:is(.ss-secondary,textarea,select,input,.ss-drop,summary):hover{background:#fff3bf}:is(.ss-secondary,summary):active{background:#ffda49}.ss-primary[aria-disabled=true],:is(button,input,textarea,select):disabled{background:#bcdcd0;color:#264339}:focus-visible{outline:3px solid #102d26;outline-offset:3px}button:active{transform:translateY(2px)}progress{accent-color:var(--accent)}[data-tool-output]{animation:proof 160ms ease-out}@keyframes proof{from{opacity:0;transform:translateY(5px)}}@media(prefers-reduced-motion:reduce){[data-tool-output]{animation:none}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "labels"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Labels",
+    "links": [
+      {
+        "label": "Make labels",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      },
+      {
+        "label": "About",
+        "href": "/about/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Policies",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Use",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refund Policy",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "An independent tool, not affiliated with Avery."
+}

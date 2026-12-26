@@ -1,0 +1,45 @@
+{
+  "title": "Privacy Policy — Bulk Barcode Generato",
+  "description": "Privacy Policy for Bulk Barcode Generato: data practices, commitments, and how to reach the operator.",
+  "h1": "Privacy Policy",
+  "heroText": "This page states the privacy policy for Bulk Barcode Generato. Practices change only after this page is updated.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "data-categories",
+      "title": "What the site uses",
+      "body": "To make the labels you request, your browser reads your spreadsheets, pasted IDs and print settings. If you ask for help, the contact form sends the site owner your name, reply email and message. These are separate steps. Sending a question doesn’t attach your spreadsheets. Please use made-up item IDs and leave confidential data out of your message."
+    },
+    {
+      "id": "processors",
+      "title": "Who handles your data",
+      "body": "The label generator runs on your device. Cloudflare hosts the site and stores your support message in the owner’s database so the owner can respond. The free tool requires neither an account nor a payment. If accounts and purchases become available, the sign-in provider will process your account email for sign-in and receipts, and a hosted payment provider will process your payment details to complete the purchase. The site will not receive your card details."
+    },
+    {
+      "id": "retention",
+      "title": "How long data stays",
+      "body": "Your working batch stays in the open page. Clear it or close the tab to remove it. Your original files and downloaded PDFs stay wherever you saved them. The owner keeps contact messages for support. You can request their deletion. If you open an account when sign-in becomes available, the account email will be kept while the account is open and deleted on request. Payment records held by the checkout provider follow its retention policy."
+    },
+    {
+      "id": "rights-contact",
+      "title": "Review or delete information",
+      "body": "Use the [contact form](/contact/) to ask which details relate to you or to request a correction or deletion. Include the email you used for your earlier message so the owner can find it. The owner will respond within a reasonable time."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Independence",
+      "body": "Bulk Barcode Generato is independent. The brands named on the site do not sponsor or endorse it. Each trademark belongs to its owner."
+    },
+    {
+      "id": "your-files",
+      "title": "What gets counted",
+      "body": "The live site counts page views, clicks and label jobs in aggregate to learn which steps work. A job can report success or an error without including a filename, ID, price or file contents. These counts use no cookies, visitor or session identifiers, or storage on your device. They aren’t linked to one another or to you. Browsers that send Do Not Track or Global Privacy Control aren’t counted."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "dateModified": "2026-12-26"
+  }
+}

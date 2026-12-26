@@ -1,0 +1,40 @@
+{
+  "title": "Terms of Use | Bulk Barcode Generato",
+  "description": "Read the Bulk Barcode Generato terms for using your own IDs, checking label output, and making paid purchases.",
+  "h1": "Terms of Use",
+  "heroText": "These terms apply when you use Bulk Barcode Generato to create labels or buy a plan. This is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "acceptable-use",
+      "title": "Use IDs you control",
+      "body": "Enter only product or asset IDs you have permission to use. Do not misrepresent goods, shipments or ownership with labels you print."
+    },
+    {
+      "id": "output-checks",
+      "title": "Check before printing",
+      "body": "Compare the preview with the original sheet. Check the ID column, leading zeros, received quantities and any prices you matched. Flagged rows do not print.",
+      "items": [
+        {
+          "title": "Match the paper",
+          "body": "The PDF places 14 labels on A4 or Letter paper. It isn’t a template for pre-cut stock such as Avery 5160. Bulk Barcode Generato is independent of Avery."
+        },
+        {
+          "title": "Test one sheet",
+          "body": "Print at actual size and scan a label with your own reader before printing the rest of the batch."
+        }
+      ]
+    },
+    {
+      "id": "paid-use",
+      "title": "Paid purchases",
+      "body": "Only the free tool is available now. Before any future purchase, review the [prices and billing periods](/pricing/) and the [refund policy](/refund/). These terms do not limit your legal rights."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://site.example/terms/",
+    "name": "Terms of Use"
+  }
+}

@@ -1,0 +1,76 @@
+name = "bulk-barcode-generato"
+main = "worker.mjs"
+compatibility_date = "2026-07-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+# An address the site does not have gets the built 404.html with status 404,
+# not an empty body (Mashup Maker's blank 404, 2026-11-24).
+not_found_handling = "404-page"
+
+[observability]
+enabled = true
+
+[version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[vars]
+SHIPSITE_PROJECT_ID = "prj_106c38df-17a"
+NEXT_PUBLIC_SITE_URL = "https://prj-106c38df-17a-bulk-barcode-ge.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "production"
+
+[env.preview]
+name = "bulk-barcode-generato-preview"
+workers_dev = true
+
+[env.preview.assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[env.preview.observability]
+enabled = true
+
+[env.preview.version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[env.preview.vars]
+SHIPSITE_PROJECT_ID = "prj_106c38df-17a"
+NEXT_PUBLIC_SITE_URL = "https://prj-106c38df-17a-bulk-barcode-ge.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "preview"
+
+[env.production]
+name = "bulk-barcode-generato"
+workers_dev = true
+
+[env.production.assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[env.production.observability]
+enabled = true
+
+[env.production.version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[env.production.vars]
+SHIPSITE_PROJECT_ID = "prj_106c38df-17a"
+NEXT_PUBLIC_SITE_URL = "https://prj-106c38df-17a-bulk-barcode-ge.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "production"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "bulk-barcode-generato-preview"
+database_id = "9fa53c6f-76a8-4220-9f1d-2eb2ae59b0e7"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "bulk-barcode-generato-production"
+database_id = "7fac6c33-9620-48e7-b9ae-e8d83d1d76da"

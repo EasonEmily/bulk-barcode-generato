@@ -1,0 +1,25 @@
+{
+  "title": "Cookie Policy — Bulk Barcode Generato",
+  "description": "Cookie Policy for Bulk Barcode Generato: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for Bulk Barcode Generato. Practices change only after this page is updated.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cookies",
+      "title": "How visits are counted",
+      "body": "The site uses no non-essential cookies, so you don’t need to accept cookies to make labels. The live site counts page views and clicks in aggregate without cookies, visitor or session identifiers, or storage on your device. It doesn’t link actions to you or to one another. Browsers that send Do Not Track or Global Privacy Control are not counted. Before adding analytics or advertising cookies, we’ll update this policy and ask for consent."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Independence",
+      "body": "Bulk Barcode Generato operates independently. The companies whose products we mention don’t sponsor or endorse this site. All trademarks belong to their respective owners."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-26"
+  }
+}
