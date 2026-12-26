@@ -16,6 +16,7 @@
     "cf-preview": "opennextjs-cloudflare preview"
   },
   "dependencies": {
+    "@fontsource/asap": "^6.0.0",
     "@fontsource/barlow-semi-condensed": "^6.0.0",
     "@fontsource/public-sans": "^6.0.0",
     "@opennextjs/cloudflare": "1.20.16",

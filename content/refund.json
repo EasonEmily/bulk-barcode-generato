@@ -1,29 +1,25 @@
 {
-  "title": "Print Barcode Labels From Excel | Refunds and Cancellation",
-  "description": "Find out how to request cancellation or ask for a billing review, and what details to include when you report a charge.",
-  "h1": "Refunds and Cancellation",
-  "heroText": "Cancellation stops future renewals. A refund request asks us to review a charge you have already paid.",
+  "title": "Refund Policy — Print Barcode Labels From Excel",
+  "description": "Refund Policy for Print Barcode Labels From Excel: data practices, commitments, and how to reach the operator.",
+  "h1": "Refund Policy",
+  "heroText": "This page states the refund policy for Print Barcode Labels From Excel. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "cancellation",
-      "title": "Stop the next renewal",
-      "body": "Request cancellation before your next renewal. If you cannot find how to cancel, use the [contact form](/contact/) and include the billing email and plan name so we can identify the subscription."
+      "id": "refund",
+      "title": "Refund",
+      "body": "Payments are taken by a hosted payment provider; this site never sees or stores your card details. Prices and any tax that applies are shown at checkout. A subscription is billed in advance for the period you choose and renews until you cancel. You can cancel at any time from your account: no further charge is made, and what you paid for stays available until the end of the period already paid. Refunds: within 14 days of a charge, if you have not used the paid allowance that charge covers, ask through the site's contact options for a full refund. A period or allowance already used is not refunded, except where the law requires it. If a fault of ours keeps a paid feature from working, ask for a refund in proportion. Nothing here limits the rights you have under the consumer law of where you live."
     },
     {
-      "id": "refunds",
-      "title": "Request a refund review",
-      "body": "Send the charge date, amount and receipt reference if you have one. If the issue is a label count, mention the approved received quantity and the number of labels in the PDF; do not send payment card details or full spreadsheets."
-    },
-    {
-      "id": "billing-terms",
-      "title": "Check your billing terms",
-      "body": "See [Pricing](/pricing/) for plan options and [Terms](/terms/) for the conditions that apply to your purchase. Your statutory rights still apply."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "url": "https://site.example/refund/"
+    "name": "Refund Policy",
+    "dateModified": "2026-12-26"
   }
 }

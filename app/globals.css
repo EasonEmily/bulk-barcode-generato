@@ -1,6 +1,7 @@
-@import "@fontsource/barlow-semi-condensed/latin-800.css";
-@import "@fontsource/public-sans/latin-400.css";
-@import "@fontsource/public-sans/latin-700.css";
+@import "@fontsource/asap/latin-400.css";
+@import "@fontsource/asap/latin-600.css";
+@import "@fontsource/asap/latin-700.css";
+@import "@fontsource/asap/latin-800.css";
 @import "tailwindcss";
 @import "./frame-theme.css";
 @import "./labels.css";
