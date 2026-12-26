@@ -8,27 +8,27 @@
     {
       "id": "acceptable-use",
       "title": "Using the tool",
-      "body": "Use files and identifiers that you have permission to process. Do not use the service to create unlawful or misleading labels or access another shop's records without permission."
+      "body": "Only process spreadsheets and product identifiers you have permission to use. Do not access another shop’s records without authorization or make unlawful or misleading labels."
     },
     {
       "id": "warranty",
-      "title": "Checking your labels",
-      "body": "Check the product, price, count, and printed barcode before you apply labels. The service is provided as available and does not guarantee that a label will scan or print correctly on your equipment."
+      "title": "Check a printed label",
+      "body": "Compare the product, price and count with your records before labeling stock. Print a test page and scan a barcode on your own equipment. The service is provided as available, without a guarantee that every printer or scanner will reproduce or read the labels correctly."
     },
     {
       "id": "liability",
       "title": "Limits of liability",
-      "body": "To the extent permitted by law, the site is not responsible for indirect losses such as lost sales arising from use of the tool. Nothing here excludes liability that cannot lawfully be excluded."
+      "body": "Where the law allows, the site is not responsible for indirect losses, including lost sales, arising from use of the tool. These terms do not exclude any liability the law requires us to accept."
     },
     {
       "id": "termination",
       "title": "Ending access",
-      "body": "You can stop using the tool at any time. Access may be suspended for abuse or unlawful use. For paid services, see [Refunds and Cancellation](/refund/)."
+      "body": "You may stop using the tool at any time. The site may suspend access for abuse or unlawful use. The [refund policy](/refund/) explains how to ask about a charge."
     },
     {
       "id": "independence",
       "title": "Independent service",
-      "body": "This is an independent site run by its owner. It is not affiliated with or endorsed by any brand it names."
+      "body": "The owner runs this site independently. The brands mentioned here do not sponsor or endorse it."
     }
   ]
 }

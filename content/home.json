@@ -14,83 +14,83 @@
     {
       "id": "tool",
       "title": "Receiving Label Tool",
-      "body": "Start with the product price list and the sheet for this delivery."
+      "body": "Use the price list for selling prices and the receiving sheet for quantities. Both files stay in this browser."
     },
     {
       "id": "columns",
       "title": "Match the right columns",
-      "body": "Each file can be XLSX or CSV. Column mapping tells the tool which fields to compare and which values belong on the label.",
+      "body": "Choose an XLSX or CSV file for each input. Open More options to check which columns the tool picked before you press Match delivery.",
       "steps": [
         {
-          "title": "Find the headers",
-          "body": "For a workbook with multiple tabs, use the tab that holds the actual rows. If the export starts with a report title or date, use the row that names the columns as the header."
+          "title": "Start with the first tab",
+          "body": "For Excel workbooks, put the data on the first worksheet. Remove report titles above the column names. If the first row contains a product, turn off the header setting for that file."
         },
         {
-          "title": "Confirm the identifier",
-          "body": "Match on SKU (your product code) or barcode. Check that a code such as 0042 still has its leading zeros in both files. If the export dropped them, correct the source rather than guessing."
+          "title": "Use the same identifier",
+          "body": "Choose SKU in both sheets or barcode in both. Keep codes such as 0042 as text in Excel. Once Excel has discarded the zeros, check the original code before restoring them."
         },
         {
-          "title": "Separate price and count",
-          "body": "Take the selling price from the price list and the received quantity from the delivery record. [Microsoft's Power Query guide](https://support.microsoft.com/en-us/office/merge-queries-power-query-fd157620-5470-4c0f-b132-7ca2616d17f9) describes column-based joins for stores that already prepare their print lists in Excel (read December 26, 2026)."
+          "title": "Count what arrived",
+          "body": "Choose the selling price from the price list and the units received from this delivery. If you ordered five but accepted two, the quantity to print is two."
         }
       ]
     },
     {
       "id": "exceptions",
-      "title": "Review rows before printing",
-      "body": "Unmatched rows, ambiguous matches, and other unresolved exceptions stay out of the PDF. Use the source row to find what needs correcting.",
+      "title": "Read the flagged rows",
+      "body": "Use the row number beside a label to find the original entry. A flagged row stays out of the PDF until you correct the source and match again.",
       "items": [
         {
-          "title": "Conflicting codes",
-          "body": "If one code points to several products, check the source records before choosing a match. Similar product names are not enough to confirm that two rows refer to the same item."
+          "title": "No matching price",
+          "body": "Look for a missing code or an empty price cell. A similar product name is not enough to tie a delivery to a price."
         },
         {
-          "title": "Price or count concerns",
-          "body": "A price mismatch can be flagged when you provide a comparison price. Check which price applies before proceeding. A blank, fractional, or nonpositive unit count needs review rather than being replaced with the order quantity."
+          "title": "Duplicate price entries",
+          "body": "Keep one price record for each identifier. If the same code appears on two sizes, give each size a distinct code in both files."
         },
         {
-          "title": "Repeat delivery records",
-          "body": "A duplicate batch warning is a prompt to check whether you are reprinting or receiving more stock. If no comparable batch history is available on this device, check your receiving records before printing."
+          "title": "Invalid quantity",
+          "body": "Use a positive whole number of units. If a carton contains six individually priced items, enter six rather than one. Exclude any valid rows you have already printed."
         }
       ]
     },
     {
       "id": "printing",
-      "title": "Proof the label sheet",
-      "body": "The print preview and printable PDF use one label per approved unit. If you ordered five and accepted two in this delivery, the output is two labels, even if both fit on one page.",
+      "title": "Proof the sheet",
+      "body": "Check the total against the stock on your counter. Choose A4 or Letter and press Make printable label PDF.",
       "steps": [
         {
-          "title": "Test on plain paper",
-          "body": "Print at actual size, then hold the test against your label paper to check alignment. Scan the first and last sample labels before using the full run."
+          "title": "Check the fit",
+          "body": "Print the first page on plain paper at actual size. Hold it over your label stock to check the position of the first and last rows."
         },
         {
-          "title": "Printing an existing list?",
-          "body": "[Avery's barcode merge guide](https://www.avery.com/help/article/qr-and-barcode-merge) shows how to use an already prepared spreadsheet for printing (read December 26, 2026)."
+          "title": "Test a scan",
+          "body": "Scan a Code 128 label into a blank text field. Compare the result with the original identifier, including any zeros at the start. The price is for reading, not part of the scan."
         }
       ]
     },
     {
       "id": "start",
-      "title": "Check your next delivery",
-      "body": "Start with the files for the stock on your receiving counter."
+      "title": "Print barcode labels from Excel",
+      "body": "Have your price list and receiving sheet ready for the next batch."
     }
   ],
   "faq": [
     {
-      "question": "Can I use a purchase order as the receiving sheet?",
-      "answer": "Use it only if it shows what physically arrived. An unedited purchase order tells you what you expected, not what came off the truck."
+      "question": "Can I use a purchase order?",
+      "answer": "Only if you’ve updated it with the quantities actually received. Leave items still on back order out of this batch."
     },
     {
-      "question": "What if the same product comes in two different sizes?",
-      "answer": "Keep a distinct identifier for each size you label. If two sizes share a code, correct the source records before relying on that code to match them."
+      "question": "Do I need an Excel add-in?",
+      "answer": "No. You can use a supplier’s export directly without opening Excel or connecting a store account."
     },
     {
-      "question": "Can I open the PDF on another computer to print?",
-      "answer": "Yes. Save the PDF and open it on the computer connected to your printer. Check the print settings there before using label stock."
+      "question": "Can I print on another computer?",
+      "answer": "Yes. Download the PDF and transfer it to the computer connected to the printer. You won’t need either spreadsheet there."
     },
     {
-      "question": "Is it worth paying if I only label stock occasionally?",
-      "answer": "No. Consider the [paid plans](/pricing/) if you need to reuse several supplier setups or share batch details across shifts."
+      "question": "Does the free batch include every label?",
+      "answer": "Yes. Download the complete PDF for the rows you included. See [pricing](/pricing/) for the difference between printing a delivery and saving supplier setups."
     }
   ],
   "schema": {

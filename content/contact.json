@@ -7,18 +7,18 @@
   "sections": [
     {
       "id": "receiving",
-      "title": "Label and receiving questions",
-      "body": "For a wrong result, describe the expected label or count and what you got. Include a redacted example row and your browser. For a feature request, tell us what you still do by hand."
+      "title": "Report a label mismatch",
+      "body": "Tell us what the [receiving label tool](/#tool) showed and what you expected. Include your browser, the file type and an example with made-up values, such as SKU 0042, price $3.50, two received. For a feature request, describe the step you still do by hand."
     },
     {
       "id": "account",
-      "title": "Billing and privacy requests",
-      "body": "For billing, include your order reference. For an access, correction, or deletion request, include the email used for sign-in."
+      "title": "Billing and privacy",
+      "body": "For a billing question, include the order reference, not a card number. To request access, correction or deletion, identify the email address associated with the request."
     },
     {
       "id": "scope",
-      "title": "Printer and store issues",
-      "body": "For printer repairs or changes to your stock records, contact your printer supplier or inventory provider."
+      "title": "Printer or inventory problems",
+      "body": "If the PDF looks right but the labels print off center, check the paper size and scaling with your printer supplier. Ask your inventory provider about changes to stock records."
     }
   ]
 }

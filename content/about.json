@@ -7,18 +7,18 @@
   "sections": [
     {
       "id": "method",
-      "title": "From records to labels",
-      "body": "The [receiving label tool](/) compares the shop's price and receiving records in the browser and turns the approved rows into a printable label PDF. Large spreadsheets can be harder to process on devices with limited memory."
+      "title": "One delivery, two records",
+      "body": "A shop orders a case of mugs, but only six arrive. The [receiving label tool](/#tool) finds the selling price in the price list and takes the count from the delivery sheet. Six mugs get six labels, even if the order was for twelve."
     },
     {
       "id": "scope",
-      "title": "What stays with your shop",
-      "body": "The tool doesn't post stock movements or decide which selling price your shop should use. Make those changes in the records you already use to run the store."
+      "title": "What the shop decides",
+      "body": "If two prices share the same SKU, the tool leaves that item out of the PDF. Check the price in your own records before matching again. The tool reads the files in your browser and never changes your inventory. Larger sheets may need more memory than a phone has available."
     },
     {
       "id": "operator",
       "title": "Who runs the site",
-      "body": "This is an independent site run by its owner. It is not affiliated with the brands it names. Tell the owner about a receiving workflow through the [contact form](/contact/)."
+      "body": "The owner runs this site independently of the brands it mentions. Use the [contact form](/contact/) to describe a receiving task you still handle by hand."
     }
   ]
 }

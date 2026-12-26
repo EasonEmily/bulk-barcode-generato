@@ -7,38 +7,38 @@
   "sections": [
     {
       "id": "local",
-      "title": "Files and saved settings",
-      "body": "Working data is used for the request and is not kept afterward unless you save something. Your downloaded PDF remains wherever you saved it.",
+      "title": "Spreadsheets and downloads",
+      "body": "The price list and receiving sheet stay in your browser while you work. Close the tab to discard the current batch. Keep your original spreadsheets if you need to make the labels again.",
       "items": [
         {
-          "title": "On this device",
-          "body": "You can save current settings and choose to keep a local batch history. Manage those records separately from your downloaded files. See [Cookies and Browser Storage](/cookies/)."
+          "title": "PDF files",
+          "body": "Closing the tab does not delete downloaded labels. On a shared computer, remove copies from the Downloads folder when you finish printing."
         },
         {
-          "title": "Shared by choice",
-          "body": "Paid services store the presets or limited handoff details you explicitly choose to share, so they can be retrieved for reuse or handoff."
+          "title": "Support messages",
+          "body": "The contact form sends your email and message to the site for storage and follow-up. Use invented SKUs in examples rather than including your shop’s records."
         }
       ]
     },
     {
       "id": "account",
-      "title": "Account and payment data",
-      "body": "The sign-in provider processes your account email to sign you in and support purchases, receipts, and notices. The hosted payment provider handles card details; the site does not hold them.",
+      "title": "Accounts and payments",
+      "body": "Free matching and PDF downloads require no sign-in. If you have an account, we retain your email while it is open and delete it on request after closure, except for records required by law.",
       "items": [
         {
-          "title": "Account records",
-          "body": "Account email is kept while the account is open and deleted on request after closure, subject to legal recordkeeping duties."
+          "title": "Billing",
+          "body": "A hosted payment provider handles card information. The site does not store your card details."
         },
         {
           "title": "Site measurement",
-          "body": "We use aggregate activity counts to understand how the tool is used, without advertising or tracking cookies."
+          "body": "We count activity in aggregate without tracking cookies. The [cookie policy](/cookies/) explains how browser privacy signals affect these counts."
         }
       ]
     },
     {
       "id": "rights",
       "title": "Your data rights",
-      "body": "Use the [contact form](/contact/) to ask about access, correction, or deletion. Include the email associated with the account so we can identify the right records."
+      "body": "Use the [contact form](/contact/) to request access, correction or deletion. Include the email address we should look up."
     },
     {
       "id": "your-files",

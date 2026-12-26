@@ -2,74 +2,46 @@
   "title": "Print Barcode Labels From Excel | Pricing",
   "description": "Print your current batch free. Compare plans for reusing supplier setups and handing work over to another shift.",
   "h1": "Pricing for receiving labels",
-  "heroText": "Print this delivery free, reuse supplier setups as a solo operator, or hand batches over between shifts.",
+  "heroText": "Print this delivery free. Supplier setups and shift handoffs are planned features, not available to buy.",
   "ctas": [
     {
       "label": "Print a free batch",
       "href": "/",
       "primary": false
-    },
-    {
-      "label": "Choose monthly Store Reuse",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "reuse"
-    },
-    {
-      "label": "Choose yearly Store Reuse",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "reuse-year"
-    },
-    {
-      "label": "Choose monthly Team Handoff",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "team"
-    },
-    {
-      "label": "Choose yearly Team Handoff",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "team-year"
     }
   ],
   "sections": [
     {
       "id": "plans",
       "title": "Choose a plan",
-      "body": "Prices are in US dollars.",
+      "body": "Only Free is available today. Planned prices are in US dollars.",
       "items": [
         {
           "title": "Free",
-          "body": "$0. Match two sheets, review exceptions, and download the complete label PDF without signing in. Keep your current settings on this device."
+          "body": "$0. Match two sheets, review flagged rows and download the full label PDF without an account."
         },
         {
           "title": "Store Reuse",
-          "body": "Reuse supplier setups instead of remapping each delivery. Includes 20 saved presets, 40 preset-assisted batches per month, and 1 seat. Regular price: $9.99 a month."
+          "body": "$9.99 a month. Keep a supplier’s column choices for the next delivery."
         },
         {
           "title": "Store Reuse",
-          "body": "Reuse supplier setups instead of remapping each delivery. Includes 20 saved presets, 40 preset-assisted batches per month, and 1 seat. Pay $99.90 today and at each annual renewal."
+          "body": "$8.33 a month. Billed annually at $99.90. Save $19.98 a year on saved supplier setups."
         },
         {
           "title": "Team Handoff",
-          "body": "Give the next shift a record to work from. Share 60 saved presets across 4 seats, with 120 preset-assisted batches and 120 handoff reports per month. Pay $19.99 a month."
+          "body": "$19.99 a month. Share supplier setups and leave a batch report for the next shift."
         },
         {
           "title": "Team Handoff",
-          "body": "Give the next shift a record to work from. Share 60 saved presets across 4 seats, with 120 preset-assisted batches and 120 handoff reports per month. Pay $199.90 today and at each annual renewal."
+          "body": "$16.66 a month. Billed annually at $199.90. Save $39.98 a year on shared setups and shift reports."
         }
       ]
     },
     {
       "id": "comparison",
       "title": "Compare plans",
-      "body": "Choose based on who needs to pick up the next delivery.",
+      "body": "A preset remembers which columns to use. A handoff report tells the next shift what was printed.",
       "table": {
         "columns": [
           "Workflow",
@@ -115,26 +87,26 @@
     },
     {
       "id": "payment",
-      "title": "Payment",
-      "body": "Card payment through hosted checkout."
+      "title": "Payment questions",
+      "body": "No card is needed for the free tool. These terms describe the planned subscriptions."
     }
   ],
   "faq": [
     {
-      "question": "When do paid allowances reset?",
-      "answer": "They reset monthly from your subscription start date, including on annual plans. If you reach a paid limit, you can still check a batch and print with the free tool."
+      "question": "When will allowances reset?",
+      "answer": "Monthly from the subscription start date, even with annual billing. You can still match columns manually and print for free after reaching a preset limit."
     },
     {
-      "question": "How do I stop my subscription from renewing?",
-      "answer": "Cancel from your account before renewal. Paid access continues until the end of the period you've already paid for. See [Refunds and Cancellation](/refund/)."
+      "question": "How will cancellation work?",
+      "answer": "Cancel before renewal to stop the next charge. Access continues through the period already paid for. See the [Refund Policy](/refund/)."
     },
     {
-      "question": "What if the paid service isn't delivered?",
-      "answer": "If an included paid action needs manual fulfillment, we deliver it within two business days or refund it. Use the [contact form](/contact/) with your order reference for help."
+      "question": "What if a paid service isn’t delivered?",
+      "answer": "For an included action that needs manual fulfillment, we’ll deliver within two business days or refund it. Send your order reference through the [contact form](/contact/)."
     },
     {
-      "question": "Is tax included in the displayed prices?",
-      "answer": "The hosted checkout states any applicable tax before you pay."
+      "question": "Do the prices include tax?",
+      "answer": "The hosted checkout will show any applicable tax before you pay."
     }
   ],
   "schema": {
@@ -150,54 +122,6 @@
             "name": "Free",
             "price": 0,
             "priceCurrency": "USD"
-          },
-          {
-            "@type": "Offer",
-            "name": "Store Reuse",
-            "price": 9.99,
-            "priceCurrency": "USD",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "price": 9.99,
-              "priceCurrency": "USD",
-              "billingDuration": "P1M"
-            }
-          },
-          {
-            "@type": "Offer",
-            "name": "Store Reuse",
-            "price": 99.9,
-            "priceCurrency": "USD",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "price": 99.9,
-              "priceCurrency": "USD",
-              "billingDuration": "P1Y"
-            }
-          },
-          {
-            "@type": "Offer",
-            "name": "Team Handoff",
-            "price": 19.99,
-            "priceCurrency": "USD",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "price": 19.99,
-              "priceCurrency": "USD",
-              "billingDuration": "P1M"
-            }
-          },
-          {
-            "@type": "Offer",
-            "name": "Team Handoff",
-            "price": 199.9,
-            "priceCurrency": "USD",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "price": 199.9,
-              "priceCurrency": "USD",
-              "billingDuration": "P1Y"
-            }
           }
         ]
       },
