@@ -1,0 +1,16 @@
+{
+  "name": "Bulk Barcode Generato",
+  "short_name": "Bulk Barcode Generato",
+  "description": "Choose an ID column in your spreadsheet, review flagged rows, and make printable barcode labels in your browser.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffda49",
+  "theme_color": "#ffda49",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

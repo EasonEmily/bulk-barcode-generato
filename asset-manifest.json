@@ -1,0 +1,10 @@
+{
+  "available": [
+    "/images/entities/batches.svg",
+    "/images/entities/max-rows-per-batch.svg",
+    "/images/entities/saved-mappings.svg",
+    "/images/entities/extra-label-sizes.svg",
+    "/images/entities/reconciliation-files-with-the-one-time-purchase.svg"
+  ],
+  "missing": []
+}

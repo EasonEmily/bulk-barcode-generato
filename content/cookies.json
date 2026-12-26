@@ -1,0 +1,30 @@
+{
+  "title": "Cookie Policy | Bulk Barcode Generato",
+  "description": "Understand browser cookie settings and where to ask a privacy question about Bulk Barcode Generato.",
+  "h1": "Cookie Policy",
+  "heroText": "This page explains how to manage cookies when visiting Bulk Barcode Generato. This is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "browser-settings",
+      "title": "Manage browser cookies",
+      "body": "You can block cookies or remove existing ones in your browser settings. Clearing cookies may sign you out of a session that relies on them."
+    },
+    {
+      "id": "other-sites",
+      "title": "Cookies on other sites",
+      "body": "If you follow a link to another site, check its policy for how it uses cookies. Your browser may let you manage permissions separately for each site."
+    },
+    {
+      "id": "privacy-questions",
+      "title": "Ask a privacy question",
+      "body": "See the [privacy policy](/privacy/) for how this site handles personal information. For a question about a cookie you see, use the [contact form](/contact/) and include the cookie name and the page where you noticed it."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://site.example/cookies/",
+    "name": "Cookie Policy"
+  }
+}

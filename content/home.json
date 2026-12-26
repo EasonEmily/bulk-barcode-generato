@@ -1,0 +1,155 @@
+{
+  "title": "Bulk Barcode Generato | Free Barcode Labels from Spreadsheets",
+  "description": "Bulk Barcode Generato makes free Code 128 label PDFs from a CSV or XLSX column or pasted IDs. Find invalid entries by source row before printing.",
+  "h1": "Bulk Barcode Generato",
+  "heroText": "Bulk Barcode Generato turns your existing inventory IDs into barcode labels. The standard batch is free and needs no account.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Make barcode labels",
+      "body": "Use a column from a CSV or XLSX file, or paste one ID per line. Get a paginated Code 128 label PDF for A4 or Letter paper."
+    },
+    {
+      "id": "workflow",
+      "title": "Check the right IDs",
+      "body": "Keep your inventory file in its usual order. The [Bulk Barcode Generator import instructions](https://bulkbarcodegenerator.work/) describe reading the first column (read December 26, 2026); here you can use the column that already holds your IDs.",
+      "steps": [
+        {
+          "title": "Identify the value to encode",
+          "body": "Suppose your stock sheet lists Product, Bin, and SKU in that order. Use SKU if your inventory system looks up products by SKU; use Bin instead if these labels are for shelf locations."
+        },
+        {
+          "title": "Compare against a known record",
+          "body": "Check an ID you recognize against the original system before exporting. If it should be 00427 but the spreadsheet has already dropped the leading zeros, recover the correct value from your inventory records."
+        },
+        {
+          "title": "Trace a flagged entry",
+          "body": "If a label cannot be made from an ID, use its source row to locate the original entry. A blank between valid records is easier to investigate while you still have the surrounding product names."
+        },
+        {
+          "title": "Keep deliberate repeats",
+          "body": "Two rows may refer to the same item because you need a label for each carton. Check repeated IDs against your packing list before treating them as mistakes or deleting them from your file."
+        },
+        {
+          "title": "Verify the batch scope",
+          "body": "If your workbook contains old stock as well as current stock, check which records belong in today's run. A valid ID can still be the wrong label if it comes from a discontinued item."
+        }
+      ]
+    },
+    {
+      "id": "printing",
+      "title": "Test before printing stock",
+      "body": "Match the PDF to the paper in your printer. If you use precut stock, [Avery’s template notes](https://www.avery.com/templates/5160) explain why spacing and margins matter as much as label dimensions (read December 26, 2026).",
+      "steps": [
+        {
+          "title": "Print one sheet at actual size",
+          "body": "Turn off fit-to-page scaling. Start on plain paper, then hold the test print behind the label stock against a light and check the first and last positions for drift."
+        },
+        {
+          "title": "Scan with your usual reader",
+          "body": "Scan a sample into a blank field and compare the returned text with the original ID character by character. Try the longest ID too, and confirm it reads on the surface where it will be used."
+        }
+      ]
+    },
+    {
+      "id": "next-batch",
+      "title": "Ready to make labels?",
+      "body": "[Generate a label PDF](/#tool)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much can I put in a free batch?",
+      "answer": "Up to 1,000 source rows per batch. If you have a larger sheet, split it into smaller jobs or [compare batch plans](/pricing/)."
+    },
+    {
+      "question": "Does this assign product numbers?",
+      "answer": "No. [The tool is for IDs you already use](/about/). If a retailer requires an assigned product number, obtain that number before making a label."
+    },
+    {
+      "question": "What if the bars look clipped on paper?",
+      "answer": "Check whether your printer’s printable area cuts into the layout. Inspect the outer labels first, and don’t trim away the blank space to either side of the bars."
+    },
+    {
+      "question": "Can I make shelf labels from a list of location IDs?",
+      "answer": "Yes. Use the location ID that your stock workflow expects to receive. For example, use B03-02 if that is the value your system looks up when a worker scans the second position in bay B03."
+    },
+    {
+      "question": "What if my labels contain sensitive internal IDs?",
+      "answer": "Only use records you are authorized to print. See [how tool data is handled](/privacy/) before working with a restricted stock list."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": null,
+    "name": "Bulk Barcode Generato",
+    "url": "https://site.example/",
+    "applicationCategory": "UtilityApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Bulk Barcode Generato",
+        "url": "https://site.example/",
+        "applicationCategory": "UtilityApplication",
+        "operatingSystem": "Web",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much can I put in a free batch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Up to 1,000 source rows per batch. If you have a larger sheet, split it into smaller jobs or <a href=\"https://site.example/pricing/\">compare batch plans</a>."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this assign product numbers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. <a href=\"https://site.example/about/\">The tool is for IDs you already use</a>. If a retailer requires an assigned product number, obtain that number before making a label."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if the bars look clipped on paper?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Check whether your printer’s printable area cuts into the layout. Inspect the outer labels first, and don’t trim away the blank space to either side of the bars."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I make shelf labels from a list of location IDs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Use the location ID that your stock workflow expects to receive. For example, use B03-02 if that is the value your system looks up when a worker scans the second position in bay B03."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if my labels contain sensitive internal IDs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Only use records you are authorized to print. See <a href=\"https://site.example/privacy/\">how tool data is handled</a> before working with a restricted stock list."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

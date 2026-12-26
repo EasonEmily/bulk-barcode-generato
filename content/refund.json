@@ -1,0 +1,30 @@
+{
+  "title": "Refund Policy | Bulk Barcode Generato",
+  "description": "Find out how to request a refund from Bulk Barcode Generato and what to do about a future renewal.",
+  "h1": "Refund Policy",
+  "heroText": "If Bulk Barcode Generato cannot deliver what you paid for, the charge will be refunded. This is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "request",
+      "title": "Request a refund",
+      "body": "Use the [contact form](/contact/) to explain what went wrong and include the order reference from your receipt. Do not include full card details or attach your spreadsheet."
+    },
+    {
+      "id": "renewals",
+      "title": "Stop a future renewal",
+      "body": "A refund request does not cancel a subscription. If you want to stop future charges, contact us before your next billing date and say that you want to cancel."
+    },
+    {
+      "id": "rights",
+      "title": "Your refund rights",
+      "body": "Nothing in this policy limits any refund rights you have under applicable law."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://site.example/refund/",
+    "name": "Refund Policy"
+  }
+}
