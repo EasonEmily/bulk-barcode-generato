@@ -221,7 +221,8 @@ export function findRoute(path: string): Route | undefined {
 }
 
 export function siteOrigin(): string {
-  const configured = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+  // Static exports embed this origin at build time. Only previews may override it.
+  const configured = isPreviewDeployment() ? process.env.NEXT_PUBLIC_SITE_URL?.trim() : undefined;
   if (configured) {
     try {
       return new URL(configured).origin;
