@@ -2,7 +2,7 @@
   "title": "Print Barcode Labels From Excel",
   "description": "Match your price list to your receiving sheet and print labels for checked units received.",
   "brandName": "Print Barcode Labels From Excel",
-  "domain": "bulk-barcode-generato.shipsite-preview.dev",
+  "domain": "barcodelabelsfromexcel.com",
   "language": "en",
   "locales": [],
   "routes": [
