@@ -20,5 +20,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: normalizeRoutePath(route.path) === "/" ? "weekly" as const : "monthly" as const,
       priority: normalizeRoutePath(route.path) === "/" ? 0.8 : 0.6,
     })));
-  return [...primary, ...locales];
+  const guide: MetadataRoute.Sitemap = [{
+    url: absoluteSiteUrl("/csv-label-printing/"),
+    lastModified: "2026-12-29",
+    changeFrequency: "monthly",
+    priority: 0.7,
+  }];
+  return [...primary, ...locales, ...guide];
 }

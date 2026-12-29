@@ -7,7 +7,7 @@ export default function HomePage({config,content,route}:NativeRouteProps){
  const t=uiStringsFor(config.language);
  return <><SiteHeader config={config} currentPath={route.path}/><main id="main">
  <HeroTool title={content.h1} intro={content.heroText}><LabelTool t={t}/></HeroTool>
- {content.sections.map((s,i)=><Section key={s.id} id={s.id==="tool"?"receiving-guide":s.id} title={s.title} lead={s.body} band={i%2===1}>{s.steps?.length?<Points ordered items={s.steps.map(({title,body})=>({title,text:body}))}/>:null}{s.items?.length?<Points items={s.items.map(({title,body})=>({title,text:body}))}/>:null}</Section>)}
+ {content.sections.map((s,i)=><Section key={s.id} id={s.id==="tool"?"receiving-guide":s.id} title={s.title} lead={s.body} band={i%2===1}>{s.steps?.length?<Points ordered items={s.steps.map(({title,body})=>({title,text:body}))}/>:null}{s.items?.length?<Points items={s.items.map(({title,body})=>({title,text:body}))}/>:null}{s.id==="columns"?<p><a href="/csv-label-printing/">CSV label printing guide: match a price list and a receiving sheet without merging the files</a></p>:null}</Section>)}
  {content.faq?.length?<Section title={t.faqTitle}><Faq items={content.faq}/></Section>:null}
  <Closing title={t.printExcel} action={<a className="ss-primary" href="#tool">{t.backTitle}</a>}/>
  </main><SiteFooter config={config}/></>

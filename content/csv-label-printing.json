@@ -1,0 +1,8 @@
+{
+  "title": "CSV Label Printing From a Price List and a Receiving Sheet",
+  "description": "Match SKU to SKU across two original CSVs. TEA-054 is $8.75, ordered 5 and received 2, so print 2 Code 128 labels, not 5.",
+  "h1": "CSV label printing from two original files",
+  "heroText": "Check the column match, which rows can print, and how many labels to make.",
+  "ctas": [],
+  "sections": []
+}
