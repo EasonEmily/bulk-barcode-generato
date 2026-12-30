@@ -1,0 +1,67 @@
+{
+  "title": "Print Labels from Excel: Price List and Receiving Sheet",
+  "description": "Learn how to print labels from Excel when your price list and receiving sheet are on separate tabs. Keep leading zeros, match SKUs and print for units received.",
+  "h1": "How to print labels from Excel when your data is on two tabs",
+  "heroText": "If your price list and this delivery’s receiving sheet are on separate tabs in one workbook, save each tab as its own .xlsx file. The receiving label tool reads only the first worksheet, so selecting the same workbook twice reads the same sheet twice.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "split-workbook",
+      "title": "Copy each worksheet into a separate workbook",
+      "body": "Keep your original workbook unchanged. Make two copies of the individual worksheets, not two copies of the entire workbook.",
+      "steps": [
+        {
+          "title": "Copy the price list",
+          "body": "In desktop Excel, right-click the price list tab and choose **Move or Copy**. Under **To book**, select **(new book)**, check **Create a copy** and choose **OK**. The new workbook should contain just the price list."
+        },
+        {
+          "title": "Copy the receiving sheet",
+          "body": "Return to the original workbook and repeat those steps for this delivery’s receiving tab. Choose another new book, not the workbook you just created for the price list."
+        },
+        {
+          "title": "Save two .xlsx files",
+          "body": "After checking the SKUs, save the single-sheet workbooks as **prices.xlsx** and **receiving.xlsx**. Keep the column headers in the first row of each file."
+        }
+      ]
+    },
+    {
+      "id": "leading-zeros",
+      "title": "Keep leading zeros in both SKU columns",
+      "body": "A SKU is an identifier, not a quantity. The tool treats 00123 and 123 as different codes. Select the SKU column in each copy and set its number format to **Text** before entering or pasting SKU values.",
+      "items": [
+        {
+          "title": "Check the actual value",
+          "body": "Select a SKU cell and check the formula bar. A custom number format can display 00123 even when the underlying number is 123. Store the complete, verified code as text in both copies."
+        },
+        {
+          "title": "If zeros have already disappeared",
+          "body": "Changing the format to Text will not restore lost digits. Check the original product record, supplier file or packing slip first. Re-enter the confirmed SKU as text. Never guess how many zeros to add."
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Try matching two Excel files",
+      "body": "Start with SKU 00123 at $8.75. Five units were ordered, but only two arrived, so this row needs two labels. The second receiving row has a mismatched SKU. Use the example packing slip to correct it and see the total change from 2 to 6 labels."
+    },
+    {
+      "id": "review",
+      "title": "Review exceptions before printing",
+      "body": "After you select **Match delivery**, compare the approved rows with the delivery records. A flagged row contributes no labels, even if it has a received quantity.",
+      "items": [
+        {
+          "title": "Unmatched or missing SKU",
+          "body": "Check that both files use the same identifier and that the codes match exactly, including leading zeros, spaces and capitalization. Confirm any correction against the original records."
+        },
+        {
+          "title": "Duplicate or invalid price",
+          "body": "Each receiving SKU needs one matching price-list row with a valid selling price. Resolve duplicate entries or missing prices in the price-list copy before matching again."
+        },
+        {
+          "title": "Incorrect received quantity",
+          "body": "Use the Received column, not Ordered. A printable row needs a positive whole number of units received. Do not enter an ordered quantity just to clear an exception."
+        }
+      ]
+    }
+  ]
+}
