@@ -2,7 +2,7 @@
   "title": "Print Barcode Labels From Excel Free | Receiving Labels",
   "description": "Print Barcode Labels From Excel free. Match your price list and receiving sheet, review exceptions, and make a PDF for approved units received.",
   "h1": "Print Barcode Labels From Excel",
-  "heroText": "Print Barcode Labels From Excel uses your two original files, so you don't have to build a separate print list. Finish this batch free in your browser, without an account, plug-in, or store connection. See [how your files are handled](/privacy/).",
+  "heroText": "Choose your price list and receiving sheet as two separate files.",
   "ctas": [
     {
       "label": "See which columns to use",
@@ -14,7 +14,7 @@
     {
       "id": "tool",
       "title": "Receiving Label Tool",
-      "body": "Use the price list for selling prices and the receiving sheet for quantities. Both files stay in this browser."
+      "body": "Use the price list for selling prices and the receiving sheet for quantities. Both files stay in this browser. Finish this batch free without an account, plug-in, or store connection. See [how your files are handled](/privacy/)."
     },
     {
       "id": "columns",

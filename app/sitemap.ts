@@ -25,6 +25,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: "2026-12-29",
     changeFrequency: "monthly",
     priority: 0.7,
+  }, {
+    url: absoluteSiteUrl("/print-labels-from-excel/"),
+    lastModified: "2026-12-30",
+    changeFrequency: "monthly",
+    priority: 0.7,
   }];
   return [...primary, ...locales, ...guide];
 }
